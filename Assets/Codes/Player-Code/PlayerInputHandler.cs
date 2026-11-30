@@ -25,8 +25,7 @@ public class PlayerInputHandler : MonoBehaviour // Reads the player's input and 
         }
     }
 
-    void OnEnable() => inputActions?.Enable(); // Turn the input on when this script turns on
-    void OnDisable() => inputActions?.Disable(); // Turn the input off when this script turns off
+    void OnEnable() => inputActions?.Enable(); // Turn the shared input on when this player turns on
 
     void Update() // Runs every frame
     {

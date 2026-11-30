@@ -13,6 +13,9 @@ GameObject:
   - component: {fileID: 211502404965132479}
   - component: {fileID: -2077032920479514998}
   - component: {fileID: -5139529344536953138}
+  - component: {fileID: -6033724017248522761}
+  - component: {fileID: -4974763321742834875}
+  - component: {fileID: 3619514309181562594}
   m_Layer: 0
   m_Name: RAM-Fixed
   m_TagString: Untagged
@@ -142,3 +145,50 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.026102394, y: 0.0012348206, z: 0.0045972387}
   m_Center: {x: -3.508412e-18, y: -2.9138025e-11, z: 0.00060819864}
+--- !u!114 &-6033724017248522761
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1277661270415450777}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e884a7c55785fa41ae7f869752ccabc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartState
+  partId: RAM
+  difficulty: 1
+  fixedPrefab: {fileID: 0}
+--- !u!114 &-4974763321742834875
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1277661270415450777}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d20c167902525b498a180fd9cb5e9b0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Grabbable
+  displayName: Item
+  description: A part of the PC.
+--- !u!114 &3619514309181562594
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1277661270415450777}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 492e533a47794a541962889c16ad622d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MapPortal
+  catalog: {fileID: 11400000, guid: c5cb3ecb92866e642aa6cd6b3785762a, type: 2}
+  sceneToLoad: RAM
+  interactKey: 19
+  loadDelay: 0.5
+  allowWhileHeld: 1
+  allowWhileInspecting: 1

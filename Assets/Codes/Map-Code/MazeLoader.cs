@@ -39,7 +39,7 @@ public class MazeLoader : MonoBehaviour // loads mazes on top of the TS room and
 
     public bool InMaze { get { return IsInMaze; } } // same as IsInMaze, the name some scripts use
     public void LoadMaze(string mazeScene) { EnterMaze(mazeScene); } // same as EnterMaze, the name some scripts use
-    public void LoadMaze(string mazeScene, object extra) { EnterMaze(mazeScene); } // same, for scripts that also send a second value (it is ignored)
+    public void LoadMaze(string mazeScene, object extra) { EnterMaze(mazeScene); } // same, the second value is ignored
     public void ReturnToTS() { ReturnToRoom(); } // same as ReturnToRoom, the name some scripts use
 
     void Awake() // runs when the object is created
@@ -52,6 +52,22 @@ public class MazeLoader : MonoBehaviour // loads mazes on top of the TS room and
         Instance = this; // save this script for easy access
         DontDestroyOnLoad(gameObject); // keep this object when the scene changes
         if (useBuiltInLoadingScreen) BuildLoadingScreen(); // create the loading screen
+    }
+
+    void OnEnable() // runs when this script is switched on
+    {
+        SceneManager.sceneLoaded += MakeMazeActive; // listen for a scene finishing loading
+    }
+
+    void OnDisable() // runs when this script is switched off
+    {
+        SceneManager.sceneLoaded -= MakeMazeActive; // stop listening
+    }
+
+    void MakeMazeActive(Scene scene, LoadSceneMode mode) // runs before the new scene's Start methods
+    {
+        if (scene.name != currentMaze) return; // ignore scenes that are not our maze
+        SceneManager.SetActiveScene(scene); // new objects will now be created inside the maze
     }
 
     void BuildLoadingScreen() // creates the loading screen from code
@@ -96,7 +112,7 @@ public class MazeLoader : MonoBehaviour // loads mazes on top of the TS room and
     {
         if (loadingRoot == null) yield break; // no built-in loading screen, do nothing
         loadingRoot.SetActive(true); // switch it on
-        loadingGroup.alpha = 1f; // show it fully at once, no fade, so it is up before any lag starts
+        loadingGroup.alpha = 1f; // show it fully at once
         yield return null; // wait one frame
         yield return new WaitForEndOfFrame(); // wait until the screen was really drawn
     }
@@ -120,11 +136,11 @@ public class MazeLoader : MonoBehaviour // loads mazes on top of the TS room and
             waited += dt; // add it to the waiting time
             if (dt <= maxFrameTime) smooth++; // fast frame, count it
             else smooth = 0; // lag, start counting again
-            if (smooth >= stableFrames) break; // enough smooth frames in a row, stop waiting
+            if (smooth >= stableFrames) break; // enough smooth frames, stop waiting
         }
     }
 
-    IEnumerator Fade(float target) // fades the loading screen to a target (0 = invisible, 1 = visible)
+    IEnumerator Fade(float target) // fades the loading screen (0 = invisible, 1 = visible)
     {
         float start = loadingGroup.alpha; // where we start
         float t = 0f; // time passed
@@ -155,7 +171,7 @@ public class MazeLoader : MonoBehaviour // loads mazes on top of the TS room and
         AsyncOperation op = SceneManager.LoadSceneAsync(mazeScene, LoadSceneMode.Additive); // load the maze on top of the TS room
         while (!op.isDone) yield return null; // wait until it has loaded
 
-        SceneManager.SetActiveScene(SceneManager.GetSceneByName(mazeScene)); // make the maze the active scene
+        SceneManager.SetActiveScene(SceneManager.GetSceneByName(mazeScene)); // make sure the maze is active
 
         hidden.Clear(); // forget the old hidden list
         foreach (GameObject go in roomScene.GetRootGameObjects()) // go through everything in the TS room
@@ -194,7 +210,7 @@ public class MazeLoader : MonoBehaviour // loads mazes on top of the TS room and
             if (go != null) go.SetActive(true); // switch each one back on
         hidden.Clear(); // clear the list
 
-        foreach (PartState p in FindObjectsByType<PartState>(FindObjectsInactive.Include)) p.Apply(); // refresh each part's look, so fixed parts turn green
+        foreach (PartState p in FindObjectsByType<PartState>(FindObjectsInactive.Include)) p.Apply(); // refresh each part's look
 
         SceneManager.SetActiveScene(roomScene); // make the TS room the active scene again
         Time.timeScale = 1f; // make sure time is running

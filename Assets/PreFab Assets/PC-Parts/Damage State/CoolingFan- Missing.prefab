@@ -12,14 +12,12 @@ GameObject:
   - component: {fileID: 1439682153654672068}
   - component: {fileID: 4904483722213710765}
   - component: {fileID: 5193688758667736035}
-  - component: {fileID: -2230003630077921985}
   - component: {fileID: -1886563012078586013}
   - component: {fileID: 559477203052598918}
-  - component: {fileID: 2518730489965573098}
-  - component: {fileID: 3629760917676408895}
   - component: {fileID: -3752689715384816695}
+  - component: {fileID: 1149016360341440652}
   m_Layer: 0
-  m_Name: CoolingFan- 5
+  m_Name: CoolingFan- Missing
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -115,32 +113,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Grabbable
   displayName: Item
   description: A part of the PC.
---- !u!114 &-2230003630077921985
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1079611816342896375}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a7cfa6dc23f030a42b2df93ece68581f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ItemGrabber
-  cam: {fileID: 0}
-  pickupKey: 20
-  pickupRange: 8
-  holdDistance: 3
-  followSpeed: 12
-  inspectKey: 31
-  inspectDistance: 1.5
-  rotateSpeed: 0.3
-  zoomStep: 0.25
-  minInspectDistance: 0.6
-  maxInspectDistance: 3
-  throwMultiplier: 1.5
-  maxThrowSpeed: 18
-  minThrowSpeed: 1.5
 --- !u!114 &-1886563012078586013
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -156,10 +128,6 @@ MonoBehaviour:
   partId: RAM
   difficulty: 1
   fixedPrefab: {fileID: 0}
-  brokenColor: {r: 1, g: 0.35, b: 0.35, a: 1}
-  fixedColor: {r: 0.45, g: 1, b: 0.55, a: 1}
-  showWhenBroken: []
-  showWhenFixed: []
 --- !u!54 &559477203052598918
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -187,46 +155,6 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!114 &2518730489965573098
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1079611816342896375}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9d20c167902525b498a180fd9cb5e9b0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Grabbable
-  displayName: Item
-  description: A part of the PC.
---- !u!114 &3629760917676408895
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1079611816342896375}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a7cfa6dc23f030a42b2df93ece68581f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ItemGrabber
-  cam: {fileID: 0}
-  pickupKey: 20
-  pickupRange: 8
-  holdDistance: 3
-  followSpeed: 12
-  inspectKey: 31
-  inspectDistance: 1.5
-  rotateSpeed: 0.3
-  zoomStep: 0.25
-  minInspectDistance: 0.6
-  maxInspectDistance: 3
-  throwMultiplier: 1.5
-  maxThrowSpeed: 18
-  minThrowSpeed: 1.5
 --- !u!65 &-3752689715384816695
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -248,6 +176,24 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.020875977, y: 0.027066486, z: 0.02882295}
   m_Center: {x: 0, y: -0.0011830842, z: 0}
+--- !u!114 &1149016360341440652
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1079611816342896375}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 492e533a47794a541962889c16ad622d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MapPortal
+  catalog: {fileID: 11400000, guid: c5cb3ecb92866e642aa6cd6b3785762a, type: 2}
+  sceneToLoad: CoolingFan
+  interactKey: 19
+  loadDelay: 0.5
+  allowWhileHeld: 1
+  allowWhileInspecting: 1
 --- !u!1 &1170538803810154094
 GameObject:
   m_ObjectHideFlags: 0

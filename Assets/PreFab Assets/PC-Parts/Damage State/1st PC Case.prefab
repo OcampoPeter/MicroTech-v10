@@ -13,8 +13,10 @@ GameObject:
   - component: {fileID: 8800138125874298328}
   - component: {fileID: -6715976530274745758}
   - component: {fileID: -4232931202237652433}
+  - component: {fileID: -8707718316907467307}
+  - component: {fileID: -1226472824377771437}
   m_Layer: 0
-  m_Name: PC Case
+  m_Name: 1st PC Case
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -140,3 +142,32 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.020187687, y: 0.019999996, z: 0.025537908}
   m_Center: {x: 0.00009384332, y: 0, z: -0.0028023464}
+--- !u!114 &-8707718316907467307
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 642901660117297020}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d20c167902525b498a180fd9cb5e9b0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Grabbable
+  displayName: Item
+  description: A part of the PC.
+--- !u!114 &-1226472824377771437
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 642901660117297020}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e884a7c55785fa41ae7f869752ccabc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartState
+  partId: RAM
+  difficulty: 1
+  fixedPrefab: {fileID: 0}
