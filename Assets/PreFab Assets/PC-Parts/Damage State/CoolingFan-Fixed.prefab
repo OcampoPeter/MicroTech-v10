@@ -13,6 +13,9 @@ GameObject:
   - component: {fileID: 330109311848801548}
   - component: {fileID: 2481529007481223009}
   - component: {fileID: 1894347237272565467}
+  - component: {fileID: 7677807377303390532}
+  - component: {fileID: 3011434136670197189}
+  - component: {fileID: -627013412400853611}
   m_Layer: 0
   m_Name: CoolingFan-Fixed
   m_TagString: Untagged
@@ -144,6 +147,53 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.020875977, y: 0.027066486, z: 0.02882295}
   m_Center: {x: 2.2484229e-26, y: -0.0011830842, z: 0}
+--- !u!114 &7677807377303390532
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 391951905798314225}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e884a7c55785fa41ae7f869752ccabc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartState
+  partId: CoolingFan-Fixed
+  difficulty: 1
+  fixedPrefab: {fileID: 0}
+--- !u!114 &3011434136670197189
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 391951905798314225}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d20c167902525b498a180fd9cb5e9b0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Grabbable
+  displayName: Item
+  description: A part of the PC.
+--- !u!114 &-627013412400853611
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 391951905798314225}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 492e533a47794a541962889c16ad622d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MapPortal
+  catalog: {fileID: 11400000, guid: c5cb3ecb92866e642aa6cd6b3785762a, type: 2}
+  sceneToLoad: CoolingFan
+  interactKey: 19
+  loadDelay: 0.5
+  allowWhileHeld: 1
+  allowWhileInspecting: 1
 --- !u!1 &4512030748905228301
 GameObject:
   m_ObjectHideFlags: 0

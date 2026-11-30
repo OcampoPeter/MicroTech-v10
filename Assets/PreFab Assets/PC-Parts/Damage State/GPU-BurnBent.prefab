@@ -102,12 +102,10 @@ GameObject:
   - component: {fileID: 6054425302406290545}
   - component: {fileID: 1521439619430908637}
   - component: {fileID: 2033075260086281112}
-  - component: {fileID: -3645666247913904382}
   - component: {fileID: -2106866721540847063}
   - component: {fileID: 5733017600355645046}
-  - component: {fileID: 4080410121451647048}
-  - component: {fileID: 2564578971597250184}
   - component: {fileID: -129865517153606170}
+  - component: {fileID: 483961033429937819}
   m_Layer: 0
   m_Name: GPU-BurnBent
   m_TagString: Untagged
@@ -208,32 +206,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Grabbable
   displayName: Item
   description: A part of the PC.
---- !u!114 &-3645666247913904382
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3820729569234880996}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a7cfa6dc23f030a42b2df93ece68581f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ItemGrabber
-  cam: {fileID: 0}
-  pickupKey: 20
-  pickupRange: 8
-  holdDistance: 3
-  followSpeed: 12
-  inspectKey: 31
-  inspectDistance: 1.5
-  rotateSpeed: 0.3
-  zoomStep: 0.25
-  minInspectDistance: 0.6
-  maxInspectDistance: 3
-  throwMultiplier: 1.5
-  maxThrowSpeed: 18
-  minThrowSpeed: 1.5
 --- !u!114 &-2106866721540847063
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -249,10 +221,6 @@ MonoBehaviour:
   partId: RAM
   difficulty: 1
   fixedPrefab: {fileID: 0}
-  brokenColor: {r: 1, g: 0.35, b: 0.35, a: 1}
-  fixedColor: {r: 0.45, g: 1, b: 0.55, a: 1}
-  showWhenBroken: []
-  showWhenFixed: []
 --- !u!54 &5733017600355645046
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -280,46 +248,6 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!114 &4080410121451647048
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3820729569234880996}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9d20c167902525b498a180fd9cb5e9b0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Grabbable
-  displayName: Item
-  description: A part of the PC.
---- !u!114 &2564578971597250184
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3820729569234880996}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a7cfa6dc23f030a42b2df93ece68581f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ItemGrabber
-  cam: {fileID: 0}
-  pickupKey: 20
-  pickupRange: 8
-  holdDistance: 3
-  followSpeed: 12
-  inspectKey: 31
-  inspectDistance: 1.5
-  rotateSpeed: 0.3
-  zoomStep: 0.25
-  minInspectDistance: 0.6
-  maxInspectDistance: 3
-  throwMultiplier: 1.5
-  maxThrowSpeed: 18
-  minThrowSpeed: 1.5
 --- !u!65 &-129865517153606170
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -341,6 +269,24 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.056492038, y: 0.009111386, z: 0.021216625}
   m_Center: {x: -0.00000018347055, y: 0.000033838678, z: -0.0008697427}
+--- !u!114 &483961033429937819
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3820729569234880996}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 492e533a47794a541962889c16ad622d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MapPortal
+  catalog: {fileID: 0}
+  sceneToLoad: Maze
+  interactKey: 19
+  loadDelay: 0.5
+  allowWhileHeld: 1
+  allowWhileInspecting: 1
 --- !u!1 &4663492481554367324
 GameObject:
   m_ObjectHideFlags: 0

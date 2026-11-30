@@ -12,12 +12,12 @@ GameObject:
   - component: {fileID: 6740521787070172735}
   - component: {fileID: 2762654918355893268}
   - component: {fileID: 4332209280712149694}
-  - component: {fileID: -3319066337968911795}
   - component: {fileID: -2812744507039640323}
   - component: {fileID: 3408912971685809409}
   - component: {fileID: 8248511099998450004}
   - component: {fileID: 4594701418247257656}
   - component: {fileID: 174617328551839329}
+  - component: {fileID: 2115571979730932514}
   m_Layer: 0
   m_Name: RAM-Miss
   m_TagString: Untagged
@@ -113,32 +113,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Grabbable
   displayName: Item
   description: A part of the PC.
---- !u!114 &-3319066337968911795
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7877601815774800213}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a7cfa6dc23f030a42b2df93ece68581f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ItemGrabber
-  cam: {fileID: 0}
-  pickupKey: 20
-  pickupRange: 8
-  holdDistance: 3
-  followSpeed: 12
-  inspectKey: 31
-  inspectDistance: 1.5
-  rotateSpeed: 0.3
-  zoomStep: 0.25
-  minInspectDistance: 0.6
-  maxInspectDistance: 3
-  throwMultiplier: 1.5
-  maxThrowSpeed: 18
-  minThrowSpeed: 1.5
 --- !u!114 &-2812744507039640323
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -154,10 +128,6 @@ MonoBehaviour:
   partId: RAM
   difficulty: 1
   fixedPrefab: {fileID: 0}
-  brokenColor: {r: 1, g: 0.35, b: 0.35, a: 1}
-  fixedColor: {r: 0.45, g: 1, b: 0.55, a: 1}
-  showWhenBroken: []
-  showWhenFixed: []
 --- !u!54 &3408912971685809409
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -246,3 +216,21 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.026102394, y: 0.0012348192, z: 0.0045972387}
   m_Center: {x: 0, y: 0, z: 0.00060819864}
+--- !u!114 &2115571979730932514
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7877601815774800213}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 492e533a47794a541962889c16ad622d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MapPortal
+  catalog: {fileID: 0}
+  sceneToLoad: Maze
+  interactKey: 19
+  loadDelay: 0.5
+  allowWhileHeld: 1
+  allowWhileInspecting: 1

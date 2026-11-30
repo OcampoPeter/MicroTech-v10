@@ -10,15 +10,20 @@ public class SceneCameraMode : MonoBehaviour // sets the camera view for this sc
 
     void Start() // runs once at the start
     {
-        if (CameraModeSwitcher.Instance != null) // the switcher exists
-            CameraModeSwitcher.Instance.SetMode(mode); // set the camera view
-        else // no switcher found
-            Debug.LogWarning("SceneCameraMode: no CameraModeSwitcher found. Is the Player in this scene?"); // warn about it
+        CameraModeSwitcher switcher = CameraModeSwitcher.Instance; // get the newest player's camera switcher
 
-        PlayerMovement movement = FindFirstObjectByType<PlayerMovement>(); // find the player movement script
+        if (switcher == null) // no switcher found
+        {
+            Debug.LogWarning("SceneCameraMode: no CameraModeSwitcher found. Is the Player in this scene?"); // warn about it
+            return; // stop here
+        }
+
+        switcher.SetMode(mode); // set the camera view
+
+        PlayerMovement movement = switcher.GetComponent<PlayerMovement>(); // get the movement script on that same player
         if (movement != null) movement.canJump = allowJump; // turn jumping on or off
         else Debug.LogWarning("SceneCameraMode: no PlayerMovement found, so Allow Jump was not applied."); // warn about it
 
-        Debug.Log("SceneCameraMode: view = " + mode.ToString() + ", allow jump = " + allowJump.ToString()); // show the result in the Console
+        Debug.Log("SceneCameraMode: view = " + mode.ToString() + ", allow jump = " + allowJump.ToString()); // show the result
     }
 }

@@ -12,12 +12,10 @@ GameObject:
   - component: {fileID: 5271062515344578698}
   - component: {fileID: 6881718563697632938}
   - component: {fileID: 2932115670606639230}
-  - component: {fileID: -3282564278356180120}
   - component: {fileID: -7869744612092450979}
   - component: {fileID: 5404689874790159899}
-  - component: {fileID: 2408166118828992764}
-  - component: {fileID: 4807664750242893117}
   - component: {fileID: -4229953638253978929}
+  - component: {fileID: -6249762462902302276}
   m_Layer: 0
   m_Name: RAM-BurntBentMiss
   m_TagString: Untagged
@@ -116,32 +114,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Grabbable
   displayName: Item
   description: A part of the PC.
---- !u!114 &-3282564278356180120
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9216272262448175087}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a7cfa6dc23f030a42b2df93ece68581f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ItemGrabber
-  cam: {fileID: 0}
-  pickupKey: 20
-  pickupRange: 8
-  holdDistance: 3
-  followSpeed: 12
-  inspectKey: 31
-  inspectDistance: 1.5
-  rotateSpeed: 0.3
-  zoomStep: 0.25
-  minInspectDistance: 0.6
-  maxInspectDistance: 3
-  throwMultiplier: 1.5
-  maxThrowSpeed: 18
-  minThrowSpeed: 1.5
 --- !u!114 &-7869744612092450979
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -156,13 +128,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PartState
   partId: RAM-BurntBentMiss
   difficulty: 1
-  fixedPrefab: {fileID: 0}
-  brokenColor: {r: 1, g: 0.35, b: 0.35, a: 1}
-  fixedColor: {r: 0.45, g: 1, b: 0.55, a: 1}
-  showWhenBroken:
-  - {fileID: 9216272262448175087}
-  showWhenFixed:
-  - {fileID: 1277661270415450777, guid: 8fbd0acfbebf4e54397d55fe75be4fe6, type: 3}
+  fixedPrefab: {fileID: 1277661270415450777, guid: 8fbd0acfbebf4e54397d55fe75be4fe6, type: 3}
 --- !u!54 &5404689874790159899
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -190,46 +156,6 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!114 &2408166118828992764
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9216272262448175087}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9d20c167902525b498a180fd9cb5e9b0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Grabbable
-  displayName: Item
-  description: A part of the PC.
---- !u!114 &4807664750242893117
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9216272262448175087}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a7cfa6dc23f030a42b2df93ece68581f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ItemGrabber
-  cam: {fileID: 0}
-  pickupKey: 20
-  pickupRange: 8
-  holdDistance: 3
-  followSpeed: 12
-  inspectKey: 31
-  inspectDistance: 1.5
-  rotateSpeed: 0.3
-  zoomStep: 0.25
-  minInspectDistance: 0.6
-  maxInspectDistance: 3
-  throwMultiplier: 1.5
-  maxThrowSpeed: 18
-  minThrowSpeed: 1.5
 --- !u!65 &-4229953638253978929
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -251,3 +177,21 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.026102394, y: 0.0021177994, z: 0.0045972387}
   m_Center: {x: 0, y: -0.00007076549, z: 0.00060819864}
+--- !u!114 &-6249762462902302276
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9216272262448175087}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 492e533a47794a541962889c16ad622d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MapPortal
+  catalog: {fileID: 11400000, guid: c5cb3ecb92866e642aa6cd6b3785762a, type: 2}
+  sceneToLoad: RAM
+  interactKey: 19
+  loadDelay: 0.5
+  allowWhileHeld: 1
+  allowWhileInspecting: 1
