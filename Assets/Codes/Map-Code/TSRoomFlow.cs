@@ -1,81 +1,121 @@
 using System.Collections; // lets us use IEnumerator
 using UnityEngine; // Unity basics
-
-public static class TutorialProgress // remembers tutorial progress between scenes
-{
-    public static bool PcDelivered; // true once the first PC came out of the chute
-    public static bool PartsDelivered; // true once the catalog parts came out of the chute
-
-    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)] // runs when Play is pressed
-    static void ClearOnPlay() { PcDelivered = false; PartsDelivered = false; } // start every Play session clean
-}
+using UnityEngine.SceneManagement; // lets us keep parts in the TS room
 
 public class TSRoomFlow : MonoBehaviour // controls what the chute delivers in the TS room
 {
     [Header("References")] // Inspector title
     public DeliveryChute chute; // the chute that delivers items
-    public PartCatalog catalog; // the list of parts (RAM, GPU, CPU...)
-    public GameObject powerSupplyPrefab; // the power supply (empty = taken from the catalog)
-    public GameObject pcPrefab; // the PC to deliver
+    public PartCatalog catalog; // the list of parts
+    public GameObject powerSupplyPrefab; // the broken power supply
+
+    [Header("Parts after the power supply")] // Inspector title
+    public GameObject ramPrefab; // the broken RAM
+    public GameObject gpuPrefab; // the broken GPU (can be empty for now)
+    public GameObject cpuPrefab; // the broken CPU
 
     [Header("Timing")] // Inspector title
-    public float startDelay = 2f; // seconds to wait before the first delivery
-    public float gapBetweenPackages = 2f; // seconds between two deliveries
+    public float startDelay = 2f; // seconds to wait when the room starts
+    public float gapBetweenPackages = 2f; // seconds to wait before each delivery
 
-    [Header("After the tutorial")] // Inspector title
-    [Tooltip("ON: after the PC, the chute sends every part in the catalog that is not fixed yet.")] // hint in the Inspector
-    public bool deliverCatalogParts = true; // send the catalog parts after the tutorial
+    [Header("After the main parts")] // Inspector title
+    public bool deliverCatalogParts = true; // also send the other catalog parts
 
     [Header("Testing only")] // Inspector title
-    [Tooltip("Tick this to skip the tutorial: the chute sends the fixed power supply and the PC straight away.")] // hint in the Inspector
-    public bool skipTutorial = false; // skip the tutorial for testing
+    public bool skipTutorial = false; // counts the power supply as already fixed
 
-    public const string PowerSupplyId = "PSU"; // the name used for the power supply part
+    public const string PowerSupplyId = "PowerSupply-Broken"; // the power supply must use this id
 
-    IEnumerator Start() // runs at the start and can wait between steps
+    private GameObject currentPackage; // the broken part that is in the game now
+    private string currentId; // the id of that part
+
+    void OnEnable() // runs when the TS room is switched on
+    {
+        StartCoroutine(Flow()); // start the delivery flow
+    }
+
+    void OnDisable() // runs when this script is switched off
+    {
+        StopAllCoroutines(); // stop the flow so it never runs twice
+    }
+
+    IEnumerator Flow() // keeps checking which part should be in the room
     {
         if (chute == null) // no chute set
         {
-            Debug.LogError("TSRoomFlow: drag the ChuteMouth object into the Chute slot."); // show an error
+            Debug.LogError("TSRoomFlow: drag the chute object into the Chute slot."); // show an error
             yield break; // stop here
         }
 
-        if (powerSupplyPrefab == null && catalog != null) // no power supply set but we have a catalog
+        if (skipTutorial) PartRepair.MarkFixed(PowerSupplyId); // skip the tutorial for testing
+
+        yield return new WaitForSeconds(startDelay); // wait when the room starts
+
+        while (true) // keep checking while the room is on
         {
-            PartEntry psu = catalog.Find(PowerSupplyId); // find the power supply in the catalog
-            if (psu != null) powerSupplyPrefab = psu.prefab; // use its prefab
+            string id; // the id of the part we need now
+            GameObject prefab = NextPart(out id); // find the first part that is not fixed
+
+            if (prefab != null && NeedsDelivery(id)) // that part is not in the game yet
+            {
+                yield return new WaitForSeconds(gapBetweenPackages); // wait before delivering
+                prefab = NextPart(out id); // check again after waiting
+                if (prefab != null && NeedsDelivery(id)) Send(id, prefab); // send it if still needed
+            }
+
+            yield return new WaitForSeconds(0.5f); // check again in half a second
+        }
+    }
+
+    bool NeedsDelivery(string id) // checks if we must send this part
+    {
+        return currentId != id || currentPackage == null; // true if it is a new part or it is gone
+    }
+
+    void Send(string id, GameObject prefab) // sends one part down the chute
+    {
+        currentPackage = chute.Deliver(prefab); // spawn it and remember it
+        currentId = id; // remember which part it is
+        SceneManager.MoveGameObjectToScene(currentPackage, gameObject.scene); // keep it in the TS room
+        TutorialProgress.Sent.Add(id); // record it for other scripts
+    }
+
+    GameObject NextPart(out string id) // finds the next broken part in order
+    {
+        GameObject power = powerSupplyPrefab; // use the power supply slot first
+
+        if (power == null && catalog != null) // the slot is empty
+        {
+            PartEntry entry = catalog.Find(PowerSupplyId); // look in the catalog
+            if (entry != null) power = entry.prefab; // use the catalog prefab
         }
 
-        if (skipTutorial) PartRepair.MarkFixed(PowerSupplyId); // mark the power supply as fixed to skip the tutorial
+        id = PowerSupplyId; // the first part is the power supply
+        if (!PartRepair.IsFixed(id)) return power; // it must be fixed before anything else
 
-        yield return new WaitForSeconds(startDelay); // wait before delivering
+        GameObject[] mainParts = { ramPrefab, gpuPrefab, cpuPrefab }; // main parts in order
 
-        bool tutorialDone = PartRepair.IsFixed(PowerSupplyId); // true if the power supply is already fixed
-
-        if (!tutorialDone) // the tutorial is not done
+        foreach (GameObject part in mainParts) // check them one by one
         {
-            chute.Deliver(powerSupplyPrefab); // send only the broken power supply
-            yield break; // stop here
+            if (part == null) continue; // skip an empty slot
+            id = part.name; // the id is the prefab's name
+            if (!PartRepair.IsFixed(id)) return part; // this is the next part
         }
 
-        if (!TutorialProgress.PcDelivered) // the PC has not been delivered yet
-        {
-            chute.Deliver(powerSupplyPrefab); // send the fixed power supply
-            yield return new WaitForSeconds(gapBetweenPackages); // wait between deliveries
-            chute.Deliver(pcPrefab); // send the PC
-            TutorialProgress.PcDelivered = true; // remember the PC was delivered
-        }
+        TutorialProgress.PcDelivered = true; // the main parts are done
 
-        if (deliverCatalogParts && catalog != null && !TutorialProgress.PartsDelivered) // catalog parts not sent yet
+        if (deliverCatalogParts && catalog != null) // send the other parts too
         {
-            TutorialProgress.PartsDelivered = true; // remember they were sent
-            foreach (PartEntry p in catalog.parts) // go through each part in the catalog
+            foreach (PartEntry p in catalog.parts) // check each catalog row
             {
                 if (p.prefab == null || p.partId == PowerSupplyId) continue; // skip empty rows and the power supply
-                if (PartRepair.IsFixed(p.partId)) continue; // skip parts that are already fixed
-                yield return new WaitForSeconds(gapBetweenPackages); // wait between deliveries
-                chute.Deliver(p.prefab); // send this part
+                id = p.partId; // get this row's id
+                if (!PartRepair.IsFixed(id)) return p.prefab; // this is the next part
             }
         }
+
+        TutorialProgress.PartsDelivered = true; // there is nothing left to send
+        id = null; // no part id
+        return null; // no part to send
     }
 }

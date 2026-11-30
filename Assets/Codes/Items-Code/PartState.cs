@@ -1,41 +1,72 @@
-using UnityEngine; // Gives access to Unity classes like MonoBehaviour, Color, Renderer
+using System.Collections; // lets us use IEnumerator
+using UnityEngine; // Unity basics
+using UnityEngine.SceneManagement; // lets us move the new model into the right scene
 
-public class PartState : MonoBehaviour // Put this on a PC part to show whether it is broken or fixed
+public class PartState : MonoBehaviour // goes on a broken PC part and changes it to the fixed model
 {
-    [Header("Must be different for every part, for example RAM or CoolerFan")] // Title in the Inspector
-    public string partId = "RAM"; // The unique id of this part
+    [Header("Filled in automatically from the object's name")] // Inspector title
+    public string partId; // the unique id of this part
 
-    [Header("How hard this part's maze is (1 = easiest, 5 = hardest)")] // Title in the Inspector
-    [Range(1, 5)] public int difficulty = 1; // Difficulty slider from 1 to 5
-
-    [Header("Look: the part's color in each state")] // Title in the Inspector
-    public Color brokenColor = new Color(1f, 0.35f, 0.35f); // Color used while the part is broken (reddish)
-    public Color fixedColor = new Color(0.45f, 1f, 0.55f); // Color used once the part is fixed (greenish)
-
-    [Header("Optional: objects only shown in one state (sparks, smoke, a green light...)")] // Title in the Inspector
-    public GameObject[] showWhenBroken; // Objects that are only visible while the part is broken
-    public GameObject[] showWhenFixed; // Objects that are only visible once the part is fixed
-
-    public bool IsFixed { get { return PartRepair.IsFixed(partId); } } // True if this part has been fixed
-
-    void Start() // Runs once when the scene starts
+    void Awake() // runs as soon as the part appears
     {
-        Apply(); // Show the correct look right away
+        UseNameAsId(); // set the id before other scripts read it
     }
 
-    public void Apply() // Updates the color and the state objects of this part
+    void OnValidate() // runs in the editor when this script's values are checked
     {
-        bool fixedNow = IsFixed; // Check once whether the part is fixed
-        Color c = fixedNow ? fixedColor : brokenColor; // Pick the color that matches the state
+        UseNameAsId(); // show the name in the Inspector
+    }
 
-        foreach (Renderer r in GetComponentsInChildren<Renderer>()) // Go through every renderer on this object and its children
-        {
-            Material m = r.material; // Get this renderer's own material copy, so other objects keep their color
-            if (m.HasProperty("_BaseColor")) m.SetColor("_BaseColor", c); // If the shader uses _BaseColor (URP), set it
-            else if (m.HasProperty("_Color")) m.SetColor("_Color", c); // Otherwise if it uses _Color (built-in), set that
-        }
+    void UseNameAsId() // copies the object's name into the id
+    {
+        partId = gameObject.name.Replace("(Clone)", "").Trim(); // remove the "(Clone)" Unity adds to spawned copies
+    }
 
-        foreach (GameObject g in showWhenBroken) if (g != null) g.SetActive(!fixedNow); // Show these objects only while the part is broken
-        foreach (GameObject g in showWhenFixed) if (g != null) g.SetActive(fixedNow); // Show these objects only once the part is fixed
+    [Header("How hard this part's maze is (1 = easiest, 5 = hardest)")] // Inspector title
+    [Range(1, 5)] public int difficulty = 1; // difficulty slider from 1 to 5
+
+    [Header("The fixed model that replaces this broken part")] // Inspector title
+    public GameObject fixedPrefab; // the prefab that appears after the part is fixed
+
+    private bool swapped; // true once this part was replaced
+
+    public bool IsFixed { get { return PartRepair.IsFixed(partId); } } // true if this part has been fixed
+
+    void OnEnable() // runs when the part is switched on, at the start or later
+    {
+        StartCoroutine(ApplyNextFrame()); // check the part shortly after
+    }
+
+    IEnumerator ApplyNextFrame() // waits a moment before checking
+    {
+        yield return null; // wait one frame so the scene is ready
+        Apply(); // change the model if the part is fixed
+    }
+
+    public void Apply() // changes the model when needed
+    {
+        if (swapped) return; // already replaced, do nothing
+        if (!IsFixed) return; // still broken, keep this model
+        if (fixedPrefab == null) return; // no fixed model was set
+
+        SwapToFixed(); // replace this part with the fixed model
+    }
+
+    void SwapToFixed() // replaces the broken model with the fixed one
+    {
+        swapped = true; // make sure this happens only once
+
+        GameObject fixedObj = Instantiate(fixedPrefab, transform.position, transform.rotation); // create the fixed model in the same spot
+        fixedObj.name = fixedPrefab.name; // remove "(Clone)" from the name
+        SceneManager.MoveGameObjectToScene(fixedObj, gameObject.scene); // keep it in the same scene as the old part
+
+        PartState newState = fixedObj.GetComponent<PartState>(); // check if the new model also has this script
+        if (newState != null) newState.fixedPrefab = null; // stop it from swapping again and again
+
+        fixedObj.SetActive(true); // make sure the fixed model is switched on
+        Debug.Log("Fixed model placed: " + fixedObj.name + " at " + fixedObj.transform.position); // show where it appeared
+
+        gameObject.SetActive(false); // hide the broken part right away
+        Destroy(gameObject); // remove the broken part
     }
 }

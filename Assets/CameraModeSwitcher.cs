@@ -1,5 +1,4 @@
 using UnityEngine; // Unity basics
-using UnityEngine.SceneManagement; // lets us read the scene name
 
 public enum CameraMode // the two camera views
 {
@@ -30,9 +29,13 @@ public class CameraModeSwitcher : MonoBehaviour // switches between the two came
 
     void Awake() // runs when the object loads
     {
-        Instance = this; // save this script for easy access
         if (modelRenderers == null || modelRenderers.Length == 0) // no body parts picked
             modelRenderers = GetComponentsInChildren<Renderer>(); // use every renderer under the Player
+    }
+
+    void OnEnable() // runs each time this player is switched on, including after a maze
+    {
+        Instance = this; // make this the current camera switcher
     }
 
     void Start() // runs once at the start
@@ -43,14 +46,14 @@ public class CameraModeSwitcher : MonoBehaviour // switches between the two came
         CameraMode chosen = startMode; // start with the chosen mode
         if (decideBySceneName) // pick the view from the scene name
         {
-            string sceneName = SceneManager.GetActiveScene().name; // get the scene name
+            string sceneName = gameObject.scene.name; // get the scene this player belongs to
             bool isTsScene = sceneName == firstPersonSceneName; // true if this is the TS scene
             chosen = isTsScene ? CameraMode.FirstPerson : CameraMode.ThirdPerson; // first person in TS, third person elsewhere
 
             PlayerMovement movement = GetComponent<PlayerMovement>(); // get the movement script
             if (movement != null) movement.canJump = !isTsScene; // no jumping in the TS scene
 
-            Debug.Log("Scene '" + sceneName + "' -> " + chosen.ToString() + ", jumping " + (!isTsScene ? "on" : "off")); // show the result in the Console
+            Debug.Log("Scene '" + sceneName + "' -> " + chosen.ToString() + ", jumping " + (!isTsScene ? "on" : "off")); // show the result
         }
 
         SetMode(chosen); // apply the chosen view

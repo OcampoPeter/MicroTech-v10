@@ -1665,7 +1665,7 @@ GameObject:
   - component: {fileID: 32255015}
   - component: {fileID: 32255014}
   - component: {fileID: 32255013}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_top_frame (2).002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3020,7 +3020,7 @@ GameObject:
   - component: {fileID: 62268280}
   - component: {fileID: 62268279}
   - component: {fileID: 62268278}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_top_frame (2).001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4759,7 +4759,7 @@ GameObject:
   - component: {fileID: 100809539}
   - component: {fileID: 100809538}
   - component: {fileID: 100809537}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_frame_post (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5211,7 +5211,7 @@ GameObject:
   - component: {fileID: 112337194}
   - component: {fileID: 112337193}
   - component: {fileID: 112337192}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_4_top_frame.003
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5663,7 +5663,7 @@ GameObject:
   - component: {fileID: 126656090}
   - component: {fileID: 126656089}
   - component: {fileID: 126656088}
-  m_Layer: 15
+  m_Layer: 16
   m_Name: FinishLine
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5776,7 +5776,7 @@ GameObject:
   - component: {fileID: 129968488}
   - component: {fileID: 129968487}
   - component: {fileID: 129968486}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_top_frame (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7291,7 +7291,7 @@ GameObject:
   - component: {fileID: 172500754}
   - component: {fileID: 172500753}
   - component: {fileID: 172500752}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_frame_post.003
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7808,7 +7808,7 @@ GameObject:
   - component: {fileID: 176876350}
   - component: {fileID: 176876349}
   - component: {fileID: 176876348}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_top_frame.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9169,7 +9169,7 @@ GameObject:
   - component: {fileID: 238881801}
   - component: {fileID: 238881800}
   - component: {fileID: 238881799}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_top_frame (1).003
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9847,7 +9847,7 @@ GameObject:
   - component: {fileID: 257912435}
   - component: {fileID: 257912434}
   - component: {fileID: 257912433}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_top_frame (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11429,7 +11429,7 @@ GameObject:
   - component: {fileID: 317527859}
   - component: {fileID: 317527858}
   - component: {fileID: 317527857}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_top_frame (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11881,7 +11881,7 @@ GameObject:
   - component: {fileID: 343911130}
   - component: {fileID: 343911129}
   - component: {fileID: 343911128}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_frame_post.002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14348,7 +14348,7 @@ GameObject:
   - component: {fileID: 431210344}
   - component: {fileID: 431210343}
   - component: {fileID: 431210342}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_1_top_frame.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14750,7 +14750,7 @@ GameObject:
   - component: {fileID: 439487480}
   - component: {fileID: 439487479}
   - component: {fileID: 439487478}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_1_frame_post.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -15540,7 +15540,7 @@ GameObject:
   - component: {fileID: 456315232}
   - component: {fileID: 456315231}
   - component: {fileID: 456315230}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_frame_post (3).002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -15992,7 +15992,7 @@ GameObject:
   - component: {fileID: 464251870}
   - component: {fileID: 464251869}
   - component: {fileID: 464251868}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_top_frame (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16105,7 +16105,7 @@ GameObject:
   - component: {fileID: 465773382}
   - component: {fileID: 465773381}
   - component: {fileID: 465773380}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_top_frame (1).002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23127,7 +23127,7 @@ GameObject:
   - component: {fileID: 684090784}
   - component: {fileID: 684090783}
   - component: {fileID: 684090782}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_frame_post (2).003
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23240,7 +23240,7 @@ GameObject:
   - component: {fileID: 692296208}
   - component: {fileID: 692296207}
   - component: {fileID: 692296206}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_frame_post.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23874,7 +23874,7 @@ GameObject:
   - component: {fileID: 724037588}
   - component: {fileID: 724037587}
   - component: {fileID: 724037586}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_top_frame (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25364,7 +25364,7 @@ GameObject:
   - component: {fileID: 799504683}
   - component: {fileID: 799504682}
   - component: {fileID: 799504681}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_4_top_frame
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26381,7 +26381,7 @@ GameObject:
   - component: {fileID: 836071061}
   - component: {fileID: 836071060}
   - component: {fileID: 836071059}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_1_top_frame.003
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27171,7 +27171,7 @@ GameObject:
   - component: {fileID: 859308058}
   - component: {fileID: 859308057}
   - component: {fileID: 859308056}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_frame_post (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32432,7 +32432,7 @@ GameObject:
   - component: {fileID: 1046326859}
   - component: {fileID: 1046326858}
   - component: {fileID: 1046326857}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_top_frame (2).003
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32771,7 +32771,7 @@ GameObject:
   - component: {fileID: 1066312530}
   - component: {fileID: 1066312529}
   - component: {fileID: 1066312528}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_frame_post (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33449,7 +33449,7 @@ GameObject:
   - component: {fileID: 1089657596}
   - component: {fileID: 1089657595}
   - component: {fileID: 1089657594}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_4_frame_post.003
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34127,7 +34127,7 @@ GameObject:
   - component: {fileID: 1103002044}
   - component: {fileID: 1103002043}
   - component: {fileID: 1103002042}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_1_top_frame.002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34466,7 +34466,7 @@ GameObject:
   - component: {fileID: 1107056439}
   - component: {fileID: 1107056438}
   - component: {fileID: 1107056437}
-  m_Layer: 15
+  m_Layer: 16
   m_Name: FinishLine
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -35314,7 +35314,7 @@ GameObject:
   - component: {fileID: 1134894422}
   - component: {fileID: 1134894421}
   - component: {fileID: 1134894420}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_frame_post (1).001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -36086,7 +36086,7 @@ GameObject:
   - component: {fileID: 1154731142}
   - component: {fileID: 1154731141}
   - component: {fileID: 1154731140}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_4_frame_post
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -36425,7 +36425,7 @@ GameObject:
   - component: {fileID: 1159757998}
   - component: {fileID: 1159757997}
   - component: {fileID: 1159757996}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_top_frame
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -37733,7 +37733,7 @@ GameObject:
   - component: {fileID: 1199239403}
   - component: {fileID: 1199239402}
   - component: {fileID: 1199239401}
-  m_Layer: 15
+  m_Layer: 16
   m_Name: FinishLine
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -37959,7 +37959,7 @@ GameObject:
   - component: {fileID: 1203310937}
   - component: {fileID: 1203310936}
   - component: {fileID: 1203310935}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_top_frame.002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -38072,7 +38072,7 @@ GameObject:
   - component: {fileID: 1205871255}
   - component: {fileID: 1205871254}
   - component: {fileID: 1205871253}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_frame_post (7)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -38185,7 +38185,7 @@ GameObject:
   - component: {fileID: 1206308489}
   - component: {fileID: 1206308488}
   - component: {fileID: 1206308487}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_frame_post
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -38637,7 +38637,7 @@ GameObject:
   - component: {fileID: 1224162975}
   - component: {fileID: 1224162974}
   - component: {fileID: 1224162973}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_top_frame (3).003
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -39428,7 +39428,7 @@ GameObject:
   - component: {fileID: 1265234699}
   - component: {fileID: 1265234698}
   - component: {fileID: 1265234697}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_top_frame.003
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -41132,7 +41132,7 @@ GameObject:
   - component: {fileID: 1295186720}
   - component: {fileID: 1295186719}
   - component: {fileID: 1295186718}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_frame_post (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -42036,7 +42036,7 @@ GameObject:
   - component: {fileID: 1325205929}
   - component: {fileID: 1325205928}
   - component: {fileID: 1325205927}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_frame_post (1).003
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -43267,6 +43267,119 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1371787562}
   m_Mesh: {fileID: -2757649052253165723, guid: 4b08244b7fa36a24594709c4b88cb13b, type: 3}
+--- !u!1 &1377586039
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1377586043}
+  - component: {fileID: 1377586042}
+  - component: {fileID: 1377586041}
+  - component: {fileID: 1377586040}
+  m_Layer: 16
+  m_Name: 1Test
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!64 &1377586040
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1377586039}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 1
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 1593001272880513785, guid: 4b08244b7fa36a24594709c4b88cb13b, type: 3}
+--- !u!23 &1377586041
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1377586039}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 9066165256627225897, guid: 4b08244b7fa36a24594709c4b88cb13b, type: 3}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1377586042
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1377586039}
+  m_Mesh: {fileID: 1593001272880513785, guid: 4b08244b7fa36a24594709c4b88cb13b, type: 3}
+--- !u!4 &1377586043
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1377586039}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.7071068, y: -0, z: -0, w: 0.7071067}
+  m_LocalPosition: {x: -57.960003, y: -6.0479736, z: -327.74402}
+  m_LocalScale: {x: 14.742444, y: 10.672142, z: 1.93136}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1378421372
 GameObject:
   m_ObjectHideFlags: 0
@@ -44526,7 +44639,7 @@ GameObject:
   - component: {fileID: 1433741809}
   - component: {fileID: 1433741808}
   - component: {fileID: 1433741807}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_1_top_frame
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -44639,7 +44752,7 @@ GameObject:
   - component: {fileID: 1436244786}
   - component: {fileID: 1436244785}
   - component: {fileID: 1436244784}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_top_frame (3).002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -45477,7 +45590,7 @@ GameObject:
   - component: {fileID: 1485017451}
   - component: {fileID: 1485017450}
   - component: {fileID: 1485017449}
-  m_Layer: 15
+  m_Layer: 16
   m_Name: FinishLine
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -46381,7 +46494,7 @@ GameObject:
   - component: {fileID: 1509938185}
   - component: {fileID: 1509938184}
   - component: {fileID: 1509938183}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_frame_post (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -47569,7 +47682,7 @@ GameObject:
   - component: {fileID: 1544774428}
   - component: {fileID: 1544774427}
   - component: {fileID: 1544774426}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_frame_post (2).001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -48840,7 +48953,7 @@ GameObject:
   - component: {fileID: 1606842268}
   - component: {fileID: 1606842267}
   - component: {fileID: 1606842266}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_1_frame_post.003
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -50735,7 +50848,7 @@ GameObject:
   - component: {fileID: 1647432536}
   - component: {fileID: 1647432535}
   - component: {fileID: 1647432534}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_top_frame (7)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -54373,7 +54486,7 @@ GameObject:
   - component: {fileID: 1759208960}
   - component: {fileID: 1759208959}
   - component: {fileID: 1759208958}
-  m_Layer: 15
+  m_Layer: 16
   m_Name: FinishLine
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -54937,7 +55050,7 @@ GameObject:
   - component: {fileID: 1786709815}
   - component: {fileID: 1786709814}
   - component: {fileID: 1786709813}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_1_frame_post
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -57095,7 +57208,7 @@ GameObject:
   - component: {fileID: 1854689346}
   - component: {fileID: 1854689345}
   - component: {fileID: 1854689344}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_frame_post (3).001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -59860,7 +59973,7 @@ GameObject:
   - component: {fileID: 1951231112}
   - component: {fileID: 1951231111}
   - component: {fileID: 1951231110}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_top_frame (1).001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -60877,7 +60990,7 @@ GameObject:
   - component: {fileID: 1987456993}
   - component: {fileID: 1987456992}
   - component: {fileID: 1987456991}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_top_frame (3).001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -62798,7 +62911,7 @@ GameObject:
   - component: {fileID: 2038734395}
   - component: {fileID: 2038734394}
   - component: {fileID: 2038734393}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_frame_post (1).002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -63020,10 +63133,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 596337848067554047, guid: cbfebbc83f4288740b3026056ae74007, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 3919071894174991737, guid: cbfebbc83f4288740b3026056ae74007, type: 3}
       propertyPath: m_Name
       value: Player3DModel
@@ -63068,14 +63177,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 6012623386201700940, guid: cbfebbc83f4288740b3026056ae74007, type: 3}
-      propertyPath: heatBar
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 6012623386201700940, guid: cbfebbc83f4288740b3026056ae74007, type: 3}
-      propertyPath: fillImage
-      value: 
-      objectReference: {fileID: 0}
     - target: {fileID: 6610167068213858508, guid: cbfebbc83f4288740b3026056ae74007, type: 3}
       propertyPath: field of view
       value: 60.000004
@@ -63092,22 +63193,6 @@ PrefabInstance:
       propertyPath: orthographic size
       value: 5
       objectReference: {fileID: 0}
-    - target: {fileID: 8203137216743656996, guid: cbfebbc83f4288740b3026056ae74007, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.99937713
-      objectReference: {fileID: 0}
-    - target: {fileID: 8203137216743656996, guid: cbfebbc83f4288740b3026056ae74007, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0.035290368
-      objectReference: {fileID: 0}
-    - target: {fileID: 8203137216743656996, guid: cbfebbc83f4288740b3026056ae74007, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8203137216743656996, guid: cbfebbc83f4288740b3026056ae74007, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 8780199489692435909, guid: cbfebbc83f4288740b3026056ae74007, type: 3}
       propertyPath: m_LocalPosition.y
       value: 1.4285245
@@ -63123,14 +63208,6 @@ PrefabInstance:
     - target: {fileID: 8780199489692435909, guid: cbfebbc83f4288740b3026056ae74007, type: 3}
       propertyPath: m_LocalRotation.x
       value: -0.035290364
-      objectReference: {fileID: 0}
-    - target: {fileID: 8780199489692435909, guid: cbfebbc83f4288740b3026056ae74007, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8780199489692435909, guid: cbfebbc83f4288740b3026056ae74007, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -63375,7 +63452,7 @@ GameObject:
   - component: {fileID: 2066796060}
   - component: {fileID: 2066796059}
   - component: {fileID: 2066796058}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_top_frame (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -63713,7 +63790,7 @@ GameObject:
   - component: {fileID: 2069855025}
   - component: {fileID: 2069855024}
   - component: {fileID: 2069855023}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_frame_post (2).002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -63939,7 +64016,7 @@ GameObject:
   - component: {fileID: 2075837246}
   - component: {fileID: 2075837245}
   - component: {fileID: 2075837244}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_frame_post (3).003
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -64052,7 +64129,7 @@ GameObject:
   - component: {fileID: 2076142178}
   - component: {fileID: 2076142177}
   - component: {fileID: 2076142176}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_2_frame_post (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -65360,7 +65437,7 @@ GameObject:
   - component: {fileID: 2116199789}
   - component: {fileID: 2116199788}
   - component: {fileID: 2116199787}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Elevator_1_frame_post.002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -65471,7 +65548,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 112649365976728996, guid: 9618897b9daa85c409787edf9ac526d2, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0.0000014305115
+      value: 0.0000009536743
       objectReference: {fileID: 0}
     - target: {fileID: 112649365976728996, guid: 9618897b9daa85c409787edf9ac526d2, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -66427,3 +66504,4 @@ SceneRoots:
   - {fileID: 1266712275}
   - {fileID: 658806257}
   - {fileID: 1709742936}
+  - {fileID: 1377586043}
