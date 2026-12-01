@@ -42,12 +42,20 @@ public class SpawnPlatform : MonoBehaviour // a platform that moves the spawn po
 
         if (spawnPoint == null) // no spawn point set
         {
-            GameObject sp = GameObject.Find("SpawnPoint"); // find the object named SpawnPoint
-            if (sp != null) spawnPoint = sp.transform; // use it
-            else Debug.LogWarning("Spawn Platform '" + name + "': no object named SpawnPoint found. Drag it into the Spawn Point slot.", this); // warn about it
+            spawnPoint = FindSpawnPointInMyScene(); // find SpawnPoint in this maze only
+            if (spawnPoint == null) // none was found
+                Debug.LogWarning("Spawn Platform '" + name + "': no object named SpawnPoint found. Drag it into the Spawn Point slot.", this); // warn about it
         }
 
         SetLook(false); // start dark gray
+    }
+
+    Transform FindSpawnPointInMyScene() // looks for SpawnPoint in the same scene as this platform
+    {
+        foreach (GameObject root in gameObject.scene.GetRootGameObjects()) // go through the top objects of this scene
+            foreach (Transform t in root.GetComponentsInChildren<Transform>()) // go through each one and its children
+                if (t.name == "SpawnPoint") return t; // found it
+        return null; // nothing was found
     }
 
     void Update() // runs every frame
@@ -99,13 +107,16 @@ public class SpawnPlatform : MonoBehaviour // a platform that moves the spawn po
             TaskVisuals.SetColor(r, color, glow); // apply the color and glow
     }
 
-    void FindPlayer() // finds the player
+    void FindPlayer() // finds the player that is in the same maze
     {
         if (player != null) return; // already found
-        GameObject go = GameObject.FindWithTag("Player"); // find the object tagged Player
-        if (go == null) return; // none found
-        player = go.transform; // save its transform
-        playerCC = go.GetComponent<CharacterController>(); // save its CharacterController
-        playerCol = go.GetComponent<Collider>(); // save its collider
+        foreach (GameObject go in GameObject.FindGameObjectsWithTag("Player")) // check every object tagged Player
+        {
+            if (go.scene != gameObject.scene) continue; // skip players from other scenes, like the TS Room
+            player = go.transform; // save its transform
+            playerCC = go.GetComponent<CharacterController>(); // save its CharacterController
+            playerCol = go.GetComponent<Collider>(); // save its collider
+            return; // stop looking
+        }
     }
 }

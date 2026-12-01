@@ -219,7 +219,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PartState
   partId: GPU-BurnBentMiss
   difficulty: 1
-  fixedPrefab: {fileID: 0}
+  fixedPrefab: {fileID: 5117541856534655739, guid: a6d0ca97e52ef584084f841128fcd6ca, type: 3}
 --- !u!54 &-3904964055670413390
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -280,8 +280,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 492e533a47794a541962889c16ad622d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MapPortal
-  catalog: {fileID: 0}
-  sceneToLoad: Maze
+  catalog: {fileID: 11400000, guid: c5cb3ecb92866e642aa6cd6b3785762a, type: 2}
+  sceneToLoad: GPU
   interactKey: 19
   loadDelay: 0.5
   allowWhileHeld: 1

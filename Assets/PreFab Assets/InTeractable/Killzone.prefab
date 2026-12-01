@@ -12,8 +12,7 @@ GameObject:
   - component: {fileID: 9066120661613889294}
   - component: {fileID: 7973548821324744787}
   - component: {fileID: 3551168380439302851}
-  - component: {fileID: 7942306723210586406}
-  m_Layer: 0
+  m_Layer: 17
   m_Name: Killzone
   m_TagString: Untagged
   m_Icon: {fileID: 2800000, guid: 57517c89a809f44458493cef0310e46f, type: 3}
@@ -30,7 +29,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.012801611, y: 0, z: 0, w: 0.9999181}
   m_LocalPosition: {x: -3.4853811, y: -40.548183, z: 47.61776}
-  m_LocalScale: {x: 444.2867, y: 1, z: 448.66504}
+  m_LocalScale: {x: 3993.2, y: 1, z: 3957.9333}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -113,17 +112,3 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &7942306723210586406
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3383700081785062756}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bdf2a8d964ea3c241ba5ce6f41d7e7de, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::KillZone
-  respawnPoint: {fileID: 0}
-  fallCorruption: 20
