@@ -249,8 +249,8 @@ MonoBehaviour:
   highScoreText: {fileID: 1798518931257621518}
   partIds:
   - RAM-BurntBentMiss
-  - CPUCHIP-BurntBentMiss
   - GPU-BurnBentMiss
+  - CPUCHIP-BurntBentMiss
   partNames:
   - RAM
   - GPU
