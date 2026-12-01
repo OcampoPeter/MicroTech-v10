@@ -125,9 +125,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e884a7c55785fa41ae7f869752ccabc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PartState
-  partId: RAM
+  partId: PowerSupply-Broken
   difficulty: 1
-  fixedPrefab: {fileID: 0}
+  fixedPrefab: {fileID: 8117310488455013170, guid: 44aed3852164db243853470f80da7e66, type: 3}
 --- !u!54 &4628150577291314799
 Rigidbody:
   m_ObjectHideFlags: 0

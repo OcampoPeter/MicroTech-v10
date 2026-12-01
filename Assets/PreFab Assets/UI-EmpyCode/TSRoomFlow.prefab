@@ -46,13 +46,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TSRoomFlow
   chute: {fileID: 0}
   catalog: {fileID: 11400000, guid: c5cb3ecb92866e642aa6cd6b3785762a, type: 2}
-  powerSupplyPrefab: {fileID: 600998391008100660, guid: 45909485cc022fe4db2478e9617625ca, type: 3}
-  ramPrefab: {fileID: 0}
-  gpuPrefab: {fileID: 0}
-  cpuPrefab: {fileID: 0}
-  ramId: RAM-BurntBentMiss
-  gpuId: GPU-BurnBentMiss
-  cpuId: CPUCHIP-BurntBentMiss
+  powerSupplyPrefab: {fileID: 4280577190945689859, guid: 45909485cc022fe4db2478e9617625ca, type: 3}
+  ramPrefab: {fileID: 9216272262448175087, guid: 041eb8bd01413934f8709759e21656a5, type: 3}
+  gpuPrefab: {fileID: 9181657520279269793, guid: 13f82f5ab2846084fb025f7d1d7d768c, type: 3}
+  cpuPrefab: {fileID: 7191779596592613805, guid: ab55ddf995f55344bb9f23eac881658c, type: 3}
   startDelay: 2
   gapBetweenPackages: 2
   deliverCatalogParts: 1
