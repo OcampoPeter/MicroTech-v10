@@ -9,7 +9,7 @@ EditorBuildSettings:
     path: Assets/Scenes/TestMAP.unity
     guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 1
-    path: Assets/Scenes/Main Menu.unity
+    path: Assets/Scenes/MainMenu.unity
     guid: b69f7b21a9d0b2e40a4140b4a282bcf6
   - enabled: 1
     path: Assets/Scenes/MazeScene/RAM.unity
@@ -23,5 +23,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/MazeScene/CPU.unity
     guid: 4ec9ab62b85ab9445835b1c546b4623c
+  - enabled: 1
+    path: Assets/Scenes/MazeScene/GPU.unity
+    guid: 81a10822f47f2c24e914b78a5833d36b
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

@@ -51,6 +51,7 @@ public class ItemGrabber : MonoBehaviour // Script attached to the player that h
     private float currentInspectDistance; // Current distance while inspecting (changes with the mouse wheel)
     private Vector3 lastHeldPosition; // Item position from the last frame, used to measure speed
     private Vector3 heldVelocity; // Smoothed speed of the held item, used when throwing
+    private bool restoreOnEnable; // True if we were switched off while inspecting, so we must give movement back
 
     void Start() // Runs once when the scene starts
     {
@@ -60,9 +61,26 @@ public class ItemGrabber : MonoBehaviour // Script attached to the player that h
         InspectMode.Active = false; // Make sure we start the scene not inspecting
     }
 
+    void OnEnable() // Runs each time this script is switched on, also after we come back from a maze
+    {
+        if (!restoreOnEnable) return; // We were not inspecting when switched off, so nothing to restore
+        restoreOnEnable = false; // Only restore once
+        if (movement == null) movement = GetComponent<PlayerMovement>(); // Find the movement script if we do not have it yet
+        if (wallRun == null) wallRun = GetComponent<PlayerWallRun>(); // Find the wall run script if we do not have it yet
+        InspectMode.Active = false; // Make sure we are not inspecting
+        IsRotatingItem = false; // Make sure rotating is switched off
+        if (movement != null) movement.enabled = true; // Give movement back to the player
+        if (wallRun != null) wallRun.enabled = true; // Give wall running back to the player
+        SetCameraInput(true); // Let the camera follow the mouse again
+    }
+
     void OnDisable() // Runs when this script is turned off
     {
-        if (InspectMode.Active) ExitInspect(); // Leave inspect mode so the player is not stuck frozen
+        if (InspectMode.Active) // We were inspecting when switched off
+        {
+            restoreOnEnable = true; // Remember to give movement back when we are switched on again
+            ExitInspect(); // Leave inspect mode so the player is not stuck frozen
+        }
     }
 
     void Update() // Runs every frame
@@ -141,6 +159,11 @@ public class ItemGrabber : MonoBehaviour // Script attached to the player that h
         if (wallRun != null) wallRun.enabled = true; // Give wall running back to the player
 
         SetCameraInput(true); // Let the camera follow the mouse again
+    }
+
+    public void StopInspect() // Lets other scripts end inspecting, like pressing Q
+    {
+        if (InspectMode.Active) ExitInspect(); // Only do something if we are inspecting
     }
 
     void SetCameraInput(bool on) // Turns the mouse look of the cameras on or off
