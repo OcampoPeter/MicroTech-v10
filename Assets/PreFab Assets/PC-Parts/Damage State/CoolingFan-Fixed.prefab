@@ -16,6 +16,8 @@ GameObject:
   - component: {fileID: 7677807377303390532}
   - component: {fileID: 3011434136670197189}
   - component: {fileID: -627013412400853611}
+  - component: {fileID: 8290218469975407289}
+  - component: {fileID: 4163611937739579660}
   m_Layer: 0
   m_Name: CoolingFan-Fixed
   m_TagString: Untagged
@@ -194,6 +196,45 @@ MonoBehaviour:
   loadDelay: 0.5
   allowWhileHeld: 1
   allowWhileInspecting: 1
+--- !u!114 &8290218469975407289
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 391951905798314225}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 265a9ed22d9c1f8459ee4eea7c7cd9c1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartInfo
+  partName: Part
+  whatItDoes: 
+  whyItMatters: 
+  funFact: 
+  damages:
+  - damageName: Fried
+    cause: 
+    avoid: 
+  - damageName: Bent
+    cause: 
+    avoid: 
+  - damageName: Missing parts
+    cause: 
+    avoid: 
+--- !u!114 &4163611937739579660
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 391951905798314225}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf11b19679262604ab3146fe7e8e9484, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartGate
+  interactKey: 19
 --- !u!1 &4512030748905228301
 GameObject:
   m_ObjectHideFlags: 0
