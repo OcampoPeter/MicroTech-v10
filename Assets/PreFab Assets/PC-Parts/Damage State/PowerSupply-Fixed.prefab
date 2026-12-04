@@ -106,6 +106,8 @@ GameObject:
   - component: {fileID: -2224483880793048253}
   - component: {fileID: 1362347764843963126}
   - component: {fileID: -5682754515717822410}
+  - component: {fileID: 9181818852007278786}
+  - component: {fileID: 4161460230313141679}
   m_Layer: 0
   m_Name: PowerSupply-Fixed
   m_TagString: Untagged
@@ -121,14 +123,14 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8117310488455013170}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.7071069, y: 0, z: -0, w: 0.7071067}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 5.1079288, y: 1.04, z: 8.95}
-  m_LocalScale: {x: 129.93982, y: 129.93982, z: 129.93982}
+  m_LocalScale: {x: 41.148, y: 41.14801, z: 41.14801}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4025087740107073938}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!33 &3241843937643712828
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -264,7 +266,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e884a7c55785fa41ae7f869752ccabc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PartState
-  partId: RAM
+  partId: PowerSupply-Fixed
   difficulty: 1
   fixedPrefab: {fileID: 0}
 --- !u!114 &-5682754515717822410
@@ -281,7 +283,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MapPortal
   catalog: {fileID: 0}
   sceneToLoad: Maze
-  interactKey: 19
+  interactKey: 30
   loadDelay: 0.5
   allowWhileHeld: 1
   allowWhileInspecting: 1
+--- !u!114 &9181818852007278786
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8117310488455013170}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 265a9ed22d9c1f8459ee4eea7c7cd9c1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartInfo
+  partName: Power Supply
+  whatItDoes: Turns wall power into the low-voltage power every PC part needs.
+  whyItMatters: If the power is bad, parts can crash, restart, or get damaged.
+  funFact: A power supply has its own fan inside, because changing electricity from
+    the wall gets it hot.
+  damages: []
+--- !u!114 &4161460230313141679
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8117310488455013170}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf11b19679262604ab3146fe7e8e9484, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartGate
+  interactKey: 19

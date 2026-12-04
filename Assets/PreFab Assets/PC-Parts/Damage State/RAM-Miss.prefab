@@ -18,6 +18,8 @@ GameObject:
   - component: {fileID: 4594701418247257656}
   - component: {fileID: 174617328551839329}
   - component: {fileID: 2115571979730932514}
+  - component: {fileID: -5310134934187407825}
+  - component: {fileID: 7261823293683818064}
   m_Layer: 0
   m_Name: RAM-Miss
   m_TagString: Untagged
@@ -35,7 +37,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.5, y: 0.5, z: 0.5, w: 0.5}
   m_LocalPosition: {x: 15.725566, y: 0.97005546, z: 0.122757696}
-  m_LocalScale: {x: 83.25734, y: 56.062393, z: 90.123116}
+  m_LocalScale: {x: 24.07792, y: 5.4235578, z: 25.986692}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -125,7 +127,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e884a7c55785fa41ae7f869752ccabc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PartState
-  partId: RAM
+  partId: RAM-Miss
   difficulty: 1
   fixedPrefab: {fileID: 0}
 --- !u!54 &3408912971685809409
@@ -234,3 +236,42 @@ MonoBehaviour:
   loadDelay: 0.5
   allowWhileHeld: 1
   allowWhileInspecting: 1
+--- !u!114 &-5310134934187407825
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7877601815774800213}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 265a9ed22d9c1f8459ee4eea7c7cd9c1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartInfo
+  partName: Part
+  whatItDoes: 
+  whyItMatters: 
+  funFact: 
+  damages:
+  - damageName: Fried
+    cause: 
+    avoid: 
+  - damageName: Bent
+    cause: 
+    avoid: 
+  - damageName: Missing parts
+    cause: 
+    avoid: 
+--- !u!114 &7261823293683818064
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7877601815774800213}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf11b19679262604ab3146fe7e8e9484, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartGate
+  interactKey: 19
