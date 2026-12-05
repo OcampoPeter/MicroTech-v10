@@ -1,143 +1,5 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &2289321106168701661
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2633209466001246069}
-  - component: {fileID: 5760291011344877665}
-  m_Layer: 0
-  m_Name: Hotspot_Bent
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &2633209466001246069
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2289321106168701661}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
-  m_LocalPosition: {x: 0.00444, y: 0, z: -0.00181}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1332043156501284133}
-  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
---- !u!114 &5760291011344877665
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2289321106168701661}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 87e06a1689f4ab6408d6f594082bb20c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DamageHotspot
-  damageIndex: 1
-  facingLimit: 0.35
---- !u!1 &7901828349549712358
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 6314653550377491100}
-  - component: {fileID: 3552946799615724284}
-  m_Layer: 0
-  m_Name: Hotspot_Missing
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &6314653550377491100
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7901828349549712358}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0.7071068, y: 0, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: 0.00753, y: 0.0011, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1332043156501284133}
-  m_LocalEulerAnglesHint: {x: -90, y: 0, z: 0}
---- !u!114 &3552946799615724284
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7901828349549712358}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 87e06a1689f4ab6408d6f594082bb20c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DamageHotspot
-  damageIndex: 2
-  facingLimit: 0.35
---- !u!1 &8259599893630743845
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 5435759483681907400}
-  - component: {fileID: 6355145818258066061}
-  m_Layer: 0
-  m_Name: Hotspot_Fried
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &5435759483681907400
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8259599893630743845}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0.7071068, y: 0, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: -0.00451, y: 0.0011, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1332043156501284133}
-  m_LocalEulerAnglesHint: {x: -90, y: 0, z: 0}
---- !u!114 &6355145818258066061
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8259599893630743845}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 87e06a1689f4ab6408d6f594082bb20c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DamageHotspot
-  damageIndex: 0
-  facingLimit: 0.35
 --- !u!1 &9216272262448175087
 GameObject:
   m_ObjectHideFlags: 0
@@ -154,8 +16,6 @@ GameObject:
   - component: {fileID: 5404689874790159899}
   - component: {fileID: -4229953638253978929}
   - component: {fileID: -6249762462902302276}
-  - component: {fileID: 3258385831482529910}
-  - component: {fileID: 4953526421735726505}
   m_Layer: 0
   m_Name: RAM-BurntBentMiss
   m_TagString: Untagged
@@ -173,12 +33,9 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.5, y: 0.5, z: 0.5, w: 0.5}
   m_LocalPosition: {x: 12.865149, y: 0.97005546, z: 0.122757696}
-  m_LocalScale: {x: 24.07792, y: 5.4235578, z: 25.986692}
+  m_LocalScale: {x: 83.25734, y: 56.062393, z: 90.123116}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 2633209466001246069}
-  - {fileID: 6314653550377491100}
-  - {fileID: 5435759483681907400}
+  m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: 90}
 --- !u!33 &5271062515344578698
@@ -318,7 +175,7 @@ BoxCollider:
   m_ProvidesContacts: 1
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.027, y: 0.004, z: 0.0045972387}
+  m_Size: {x: 0.026102394, y: 0.0021177994, z: 0.0045972387}
   m_Center: {x: 0, y: -0.00007076549, z: 0.00060819864}
 --- !u!114 &-6249762462902302276
 MonoBehaviour:
@@ -338,43 +195,3 @@ MonoBehaviour:
   loadDelay: 0.5
   allowWhileHeld: 1
   allowWhileInspecting: 1
---- !u!114 &3258385831482529910
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9216272262448175087}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 265a9ed22d9c1f8459ee4eea7c7cd9c1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PartInfo
-  partName: RAM
-  whatItDoes: Short-term memory that holds the data your programs are using right
-    now.
-  whyItMatters: Faulty or too little RAM causes slowdowns and crashes.
-  funFact: RAM forgets everything when the power is turned off.
-  damages:
-  - damageName: Fried
-    cause: Static electricity or a power surge.
-    avoid: Touch the metal case first and use a surge protector.
-  - damageName: Bent
-    cause: Forcing the stick into the slot at an angle.
-    avoid: Line up the notch and press evenly until the clips click.
-  - damageName: Missing parts
-    cause: Rough handling that knocks off tiny chips.
-    avoid: Hold the stick by its edges.
---- !u!114 &4953526421735726505
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9216272262448175087}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cf11b19679262604ab3146fe7e8e9484, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PartGate
-  interactKey: 19

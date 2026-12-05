@@ -1,97 +1,5 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &6231799667343838053
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 794747029415287986}
-  - component: {fileID: 336153329428970638}
-  m_Layer: 0
-  m_Name: Hotspot_Bent
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &794747029415287986
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6231799667343838053}
-  serializedVersion: 2
-  m_LocalRotation: {x: 1, y: 0, z: 0, w: 0}
-  m_LocalPosition: {x: -0.397, y: -0, z: 0.017}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 6219589905323746843}
-  m_LocalEulerAnglesHint: {x: 180, y: 0, z: 0}
---- !u!114 &336153329428970638
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6231799667343838053}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 87e06a1689f4ab6408d6f594082bb20c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DamageHotspot
-  damageIndex: 1
-  facingLimit: 0.35
---- !u!1 &6669275894615673284
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2569372465094978476}
-  - component: {fileID: 8736412290771625210}
-  m_Layer: 0
-  m_Name: Hotspot_Fried
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &2569372465094978476
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6669275894615673284}
-  serializedVersion: 2
-  m_LocalRotation: {x: 1, y: 0, z: 0, w: 0}
-  m_LocalPosition: {x: -0.147, y: 0.008, z: 0.02}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 6219589905323746843}
-  m_LocalEulerAnglesHint: {x: 180, y: 0, z: 0}
---- !u!114 &8736412290771625210
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6669275894615673284}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 87e06a1689f4ab6408d6f594082bb20c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DamageHotspot
-  damageIndex: 0
-  facingLimit: 0.35
 --- !u!1 &7191779596592613805
 GameObject:
   m_ObjectHideFlags: 0
@@ -108,8 +16,6 @@ GameObject:
   - component: {fileID: 8387675686062750390}
   - component: {fileID: 2669926851882679433}
   - component: {fileID: 1962085158439321593}
-  - component: {fileID: 2348776816307388885}
-  - component: {fileID: 5292705976319631563}
   m_Layer: 0
   m_Name: CPUCHIP-BurntBentMiss
   m_TagString: Untagged
@@ -127,12 +33,9 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.7069834, y: 0, z: 0, w: 0.7072302}
   m_LocalPosition: {x: -15.967322, y: 0.58287174, z: -2.0046208}
-  m_LocalScale: {x: -0.3296781, y: -0.32726005, z: -0.31655493}
+  m_LocalScale: {x: -0.93922067, y: -0.93922067, z: -0.93922067}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 794747029415287986}
-  - {fileID: 1755225651671101979}
-  - {fileID: 2569372465094978476}
+  m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: -89.98, y: 0, z: 0}
 --- !u!33 &8798287458297394780
@@ -224,7 +127,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PartState
   partId: CPUCHIP-BurntBentMiss
   difficulty: 1
-  fixedPrefab: {fileID: 1115346024313426583, guid: d72e864821b2ec74c9ddfec87e57e281, type: 3}
+  fixedPrefab: {fileID: 3563126157476041995, guid: a43f6232fade8c04aa901cfa4d635d8e, type: 3}
 --- !u!54 &8387675686062750390
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -271,7 +174,7 @@ BoxCollider:
   m_ProvidesContacts: 1
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.73, y: 0.72, z: 0.12}
+  m_Size: {x: 0.67487824, y: 0.6748783, z: 0.083098955}
   m_Center: {x: -0.18785644, y: 0.005097509, z: -0.031549525}
 --- !u!114 &1962085158439321593
 MonoBehaviour:
@@ -291,88 +194,3 @@ MonoBehaviour:
   loadDelay: 0.5
   allowWhileHeld: 1
   allowWhileInspecting: 1
---- !u!114 &2348776816307388885
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7191779596592613805}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 265a9ed22d9c1f8459ee4eea7c7cd9c1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PartInfo
-  partName: CPU
-  whatItDoes: The brain of the PC. It runs the instructions that programs give it.
-  whyItMatters: It sets how fast everything feels.
-  funFact: A tiny CPU chip holds billions of transistors.
-  damages:
-  - damageName: Fried
-    cause: Running without a cooler or without thermal paste.
-    avoid: Install the cooler with fresh paste.
-  - damageName: Bent
-    cause: Forcing the CPU into the socket the wrong way, which bends the pins.
-    avoid: Match the corner marker and never force it.
-  - damageName: Missing parts
-    cause: Pins breaking off from rough handling.
-    avoid: Hold the CPU by its edges and keep it in its protective tray.
---- !u!114 &5292705976319631563
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7191779596592613805}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cf11b19679262604ab3146fe7e8e9484, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PartGate
-  interactKey: 19
---- !u!1 &7966227080670798213
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1755225651671101979}
-  - component: {fileID: 3500845798264901829}
-  m_Layer: 0
-  m_Name: Hotspot_Missing
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1755225651671101979
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7966227080670798213}
-  serializedVersion: 2
-  m_LocalRotation: {x: 1, y: 0, z: 0, w: 0}
-  m_LocalPosition: {x: 0.062, y: -0.007, z: 0.015}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 6219589905323746843}
-  m_LocalEulerAnglesHint: {x: 180, y: 0, z: 0}
---- !u!114 &3500845798264901829
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7966227080670798213}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 87e06a1689f4ab6408d6f594082bb20c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DamageHotspot
-  damageIndex: 2
-  facingLimit: 0.35

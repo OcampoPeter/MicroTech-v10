@@ -21,10 +21,11 @@ public class MapPortal : MonoBehaviour
     public bool allowWhileHeld = true;
     public bool allowWhileInspecting = true;
 
+    // The scene to come back to. Another script can read this later to send you home.
     public static string ReturnScene;
 
     private Grabbable grabbable;
-    private PartState part;
+    private PartState part; // optional: tells us if this part is already fixed
     private bool loading;
 
     void OnEnable()
@@ -52,6 +53,7 @@ public class MapPortal : MonoBehaviour
     {
         if (loading || Keyboard.current == null) return;
 
+        // A part that is already fixed has nothing left to repair
         if (part != null && part.IsFixed) return;
 
         if (!IsHeldOrInspecting()) return;
@@ -63,7 +65,11 @@ public class MapPortal : MonoBehaviour
     private bool IsHeldOrInspecting()
     {
         bool held = allowWhileHeld && grabbable != null && grabbable.IsHeld;
+
+        // Replace `false` with your inspect check, e.g. `grabbable.IsInspecting`
+        // or `PlayerLookInteract.CurrentInspected == grabbable`
         bool inspecting = allowWhileInspecting && IsCurrentlyInspectingThisItem();
+
         return held || inspecting;
     }
 
@@ -75,11 +81,9 @@ public class MapPortal : MonoBehaviour
     System.Collections.IEnumerator GoToMap()
     {
         loading = true;
-        ItemGrabber grabber = FindFirstObjectByType<ItemGrabber>(); // find the player's ItemGrabber
-        if (grabber != null) grabber.StopInspect(); // press Q for the player before leaving
-        ReturnScene = SceneManager.GetActiveScene().name;
-        PartRepair.CurrentPart = part != null ? part.partId : null;
-        PartRepair.CurrentDifficulty = part != null ? part.difficulty : 1;
+        ReturnScene = SceneManager.GetActiveScene().name;                // remember where we came from
+        PartRepair.CurrentPart = part != null ? part.partId : null;     // remember which part we are fixing
+        PartRepair.CurrentDifficulty = part != null ? part.difficulty : 1; // and how hard its maze is
         Debug.Log("Going to map: " + sceneToLoad);
 
         yield return new WaitForSeconds(loadDelay);

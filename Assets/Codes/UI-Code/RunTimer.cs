@@ -13,8 +13,6 @@ public class RunTimer : MonoBehaviour // the timer for the run
     public float Time_ { get; private set; } // seconds on the clock
     public float PenaltyTotal { get; private set; } // total penalty seconds so far
 
-    public bool Paused; // other scripts (like the tutorial) can tick this to freeze the clock
-
     private float penaltyShownAt = -10f; // when the last penalty appeared
     private bool stopped; // true after the finish line
     private bool started; // true after the first move
@@ -42,7 +40,7 @@ public class RunTimer : MonoBehaviour // the timer for the run
 
     void Update() // runs every frame
     {
-        if (started && !stopped && !Paused && !LoadingScreen.IsLoading) // timer is running, not paused and not loading
+        if (started && !stopped && !LoadingScreen.IsLoading) // timer is running and not loading
             Time_ += Time.deltaTime; // add the frame time to the clock
 
         if (timerText != null) // if there is a timer text

@@ -483,7 +483,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.7069834, y: 0, z: 0, w: 0.7072302}
   m_LocalPosition: {x: 10.725016, y: 0.5735009, z: -0.14585623}
-  m_LocalScale: {x: 3.0010467, y: 2.1910586, z: 0.85254216}
+  m_LocalScale: {x: 10.33683, y: 7.5469007, z: 2.9365036}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 6895078720759510908}
@@ -619,7 +619,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e884a7c55785fa41ae7f869752ccabc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PartState
-  partId: MotherBoard-Fix
+  partId: RAM
   difficulty: 1
   fixedPrefab: {fileID: 0}
 --- !u!114 &7220965435579614678
@@ -922,7 +922,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7677807377303390532, guid: f635713cccfe6664fb312b17cb74df07, type: 3}
       propertyPath: partId
-      value: CoolingFan-Fixed
+      value: RAM
       objectReference: {fileID: 0}
     - target: {fileID: 8327864452779641806, guid: f635713cccfe6664fb312b17cb74df07, type: 3}
       propertyPath: m_LocalScale.x
@@ -986,55 +986,3 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8327864452779641806, guid: f635713cccfe6664fb312b17cb74df07, type: 3}
   m_PrefabInstance: {fileID: 8907349239601924936}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &3976145104292565345
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 265a9ed22d9c1f8459ee4eea7c7cd9c1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PartInfo
-  partName: Part
-  whatItDoes: 
-  whyItMatters: 
-  funFact: 
-  damages:
-  - damageName: Fried
-    cause: 
-    avoid: 
-  - damageName: Bent
-    cause: 
-    avoid: 
-  - damageName: Missing parts
-    cause: 
-    avoid: 
---- !u!114 &5855865637351182218
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 265a9ed22d9c1f8459ee4eea7c7cd9c1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PartInfo
-  partName: Part
-  whatItDoes: 
-  whyItMatters: 
-  funFact: 
-  damages:
-  - damageName: Fried
-    cause: 
-    avoid: 
-  - damageName: Bent
-    cause: 
-    avoid: 
-  - damageName: Missing parts
-    cause: 
-    avoid: 

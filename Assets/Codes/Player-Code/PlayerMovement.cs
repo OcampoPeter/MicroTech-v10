@@ -106,11 +106,6 @@ public class PlayerMovement : MonoBehaviour // Handles walking, sprinting, jumpi
         currentSpeed = walkSpeed; // Start at walking speed
     }
 
-    void OnDisable() // Runs when this script is turned off
-    {
-        if (gameObject.activeInHierarchy) Debug.Log("PlayerMovement was turned off by:\n" + System.Environment.StackTrace); // Only prints when a script unticked it, so the Console shows which one
-    }
-
     public void AddPush(Vector3 amount) // Adds a sideways push (used by PlayerWallRun for the wall jump)
     {
         amount.y = 0f; // Remove any up/down part
