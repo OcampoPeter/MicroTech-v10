@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &1115346024313426583
+--- !u!1 &3563126157476041995
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,53 +8,51 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 2478418943843172667}
-  - component: {fileID: 3167313244314463582}
-  - component: {fileID: 6469510989532808492}
-  - component: {fileID: 3471567378076117724}
-  - component: {fileID: -7249186405783856716}
-  - component: {fileID: -5649974557155687773}
-  - component: {fileID: -7239593501205101394}
-  - component: {fileID: 5366224165417033254}
-  - component: {fileID: 1410824216305104750}
-  - component: {fileID: 6710484356441728963}
+  - component: {fileID: 7903604933792027744}
+  - component: {fileID: 5496007204682863264}
+  - component: {fileID: 7696954034782853636}
+  - component: {fileID: 6221849603673742239}
+  - component: {fileID: -981023402128219416}
+  - component: {fileID: 1406144963688907286}
+  - component: {fileID: 4721237220591728345}
+  - component: {fileID: -611283417665010790}
   m_Layer: 0
   m_Name: CPUCHIP-Fixed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &2478418943843172667
+  m_IsActive: 0
+--- !u!4 &7903604933792027744
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1115346024313426583}
+  m_GameObject: {fileID: 3563126157476041995}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
-  m_LocalPosition: {x: 9.646183, y: 0.58287174, z: -0.41973266}
-  m_LocalScale: {x: -0.3296781, y: -0.32726005, z: -0.31655493}
+  m_LocalRotation: {x: -0.7069834, y: 0, z: 0, w: 0.7072302}
+  m_LocalPosition: {x: -8.402817, y: 0.58287174, z: -2.0046208}
+  m_LocalScale: {x: -0.93922067, y: -0.93922067, z: -0.93922067}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!33 &3167313244314463582
+  m_LocalEulerAnglesHint: {x: -89.98, y: 0, z: 0}
+--- !u!33 &5496007204682863264
 MeshFilter:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1115346024313426583}
-  m_Mesh: {fileID: 1285189416285073013, guid: 00ec8ba88c5aafc47a2c77a7d8eda1a6, type: 3}
---- !u!23 &6469510989532808492
+  m_GameObject: {fileID: 3563126157476041995}
+  m_Mesh: {fileID: 1285189416285073013, guid: 18e696ef4c4ae8a4fbe069e2f5121281, type: 3}
+--- !u!23 &7696954034782853636
 MeshRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1115346024313426583}
+  m_GameObject: {fileID: 3563126157476041995}
   m_Enabled: 1
   m_CastShadows: 1
   m_ReceiveShadows: 1
@@ -73,10 +71,10 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -6087771358165109452, guid: 00ec8ba88c5aafc47a2c77a7d8eda1a6, type: 3}
-  - {fileID: -3522955778539423533, guid: 00ec8ba88c5aafc47a2c77a7d8eda1a6, type: 3}
-  - {fileID: -2813467912831258332, guid: 00ec8ba88c5aafc47a2c77a7d8eda1a6, type: 3}
-  - {fileID: -8274133419916619345, guid: 00ec8ba88c5aafc47a2c77a7d8eda1a6, type: 3}
+  - {fileID: -6087771358165109452, guid: 18e696ef4c4ae8a4fbe069e2f5121281, type: 3}
+  - {fileID: -3522955778539423533, guid: 18e696ef4c4ae8a4fbe069e2f5121281, type: 3}
+  - {fileID: -8274133419916619345, guid: 18e696ef4c4ae8a4fbe069e2f5121281, type: 3}
+  - {fileID: 6699446615349125189, guid: 18e696ef4c4ae8a4fbe069e2f5121281, type: 3}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -100,13 +98,42 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!54 &3471567378076117724
+--- !u!114 &6221849603673742239
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3563126157476041995}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d20c167902525b498a180fd9cb5e9b0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Grabbable
+  displayName: Item
+  description: A part of the PC.
+--- !u!114 &-981023402128219416
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3563126157476041995}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e884a7c55785fa41ae7f869752ccabc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartState
+  partId: RAM
+  difficulty: 1
+  fixedPrefab: {fileID: 0}
+--- !u!54 &1406144963688907286
 Rigidbody:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1115346024313426583}
+  m_GameObject: {fileID: 3563126157476041995}
   serializedVersion: 5
   m_Mass: 1
   m_LinearDamping: 0
@@ -127,13 +154,13 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!65 &-7249186405783856716
+--- !u!65 &4721237220591728345
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1115346024313426583}
+  m_GameObject: {fileID: 3563126157476041995}
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -146,44 +173,15 @@ BoxCollider:
   m_ProvidesContacts: 1
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.73, y: 0.72, z: 0.12}
+  m_Size: {x: 0.67487824, y: 0.6748783, z: 0.083098955}
   m_Center: {x: -0.18785644, y: 0.005097509, z: -0.031549525}
---- !u!114 &-5649974557155687773
+--- !u!114 &-611283417665010790
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1115346024313426583}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9d20c167902525b498a180fd9cb5e9b0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Grabbable
-  displayName: CPU-Fixed
-  description: A part of the PC.
---- !u!114 &-7239593501205101394
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1115346024313426583}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1e884a7c55785fa41ae7f869752ccabc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PartState
-  partId: CPUCHIP-Fixed
-  difficulty: 1
-  fixedPrefab: {fileID: 0}
---- !u!114 &5366224165417033254
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1115346024313426583}
+  m_GameObject: {fileID: 3563126157476041995}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 492e533a47794a541962889c16ad622d, type: 3}
@@ -191,37 +189,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MapPortal
   catalog: {fileID: 11400000, guid: c5cb3ecb92866e642aa6cd6b3785762a, type: 2}
   sceneToLoad: CPU
-  interactKey: 30
+  interactKey: 19
   loadDelay: 0.5
   allowWhileHeld: 1
   allowWhileInspecting: 1
---- !u!114 &1410824216305104750
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1115346024313426583}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 265a9ed22d9c1f8459ee4eea7c7cd9c1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PartInfo
-  partName: CPU
-  whatItDoes: The brain of the PC. It runs the instructions that programs give it.
-  whyItMatters: It sets how fast everything feels.
-  funFact: A tiny CPU chip holds billions of transistors.
-  damages: []
---- !u!114 &6710484356441728963
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1115346024313426583}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cf11b19679262604ab3146fe7e8e9484, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PartGate
-  interactKey: 19

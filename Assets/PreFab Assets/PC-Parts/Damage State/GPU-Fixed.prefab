@@ -196,8 +196,6 @@ GameObject:
   - component: {fileID: -5808985641986960744}
   - component: {fileID: -6140365267332150313}
   - component: {fileID: 5467896143074912372}
-  - component: {fileID: -7274606496991138414}
-  - component: {fileID: -7151699749702222054}
   m_Layer: 0
   m_Name: GPU-Fixed
   m_TagString: Untagged
@@ -215,7 +213,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
   m_LocalPosition: {x: 10.11694, y: 1.9674357, z: 1.4694723}
-  m_LocalScale: {x: 21.16955, y: 21.13008, z: 21.236357}
+  m_LocalScale: {x: 72.92635, y: 72.92635, z: 72.92635}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 53557644239258917}
@@ -357,7 +355,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e884a7c55785fa41ae7f869752ccabc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PartState
-  partId: GPU-Fixed
+  partId: RAM
   difficulty: 1
   fixedPrefab: {fileID: 0}
 --- !u!114 &5467896143074912372
@@ -374,37 +372,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MapPortal
   catalog: {fileID: 0}
   sceneToLoad: Maze
-  interactKey: 30
+  interactKey: 19
   loadDelay: 0.5
   allowWhileHeld: 1
   allowWhileInspecting: 1
---- !u!114 &-7274606496991138414
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5117541856534655739}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 265a9ed22d9c1f8459ee4eea7c7cd9c1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PartInfo
-  partName: GPU
-  whatItDoes: Draws the images you see on screen.
-  whyItMatters: It decides how smooth games and videos look.
-  funFact: A GPU has thousands of small cores that do many simple jobs at once.
-  damages: []
---- !u!114 &-7151699749702222054
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5117541856534655739}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cf11b19679262604ab3146fe7e8e9484, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PartGate
-  interactKey: 19

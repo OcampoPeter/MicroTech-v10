@@ -16,8 +16,6 @@ GameObject:
   - component: {fileID: -5963445320972909298}
   - component: {fileID: -5400748536872990937}
   - component: {fileID: 5845833159245873378}
-  - component: {fileID: 5202488102755004120}
-  - component: {fileID: -5844965236017571674}
   m_Layer: 0
   m_Name: CPUCHIP-BentMissing
   m_TagString: Untagged
@@ -35,7 +33,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.7069834, y: 0, z: 0, w: 0.7072302}
   m_LocalPosition: {x: -13.73489, y: 0.58287174, z: -2.0046208}
-  m_LocalScale: {x: -0.3296781, y: -0.32726005, z: -0.31655493}
+  m_LocalScale: {x: -0.93922067, y: -0.93922067, z: -0.93922067}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -126,7 +124,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e884a7c55785fa41ae7f869752ccabc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PartState
-  partId: CPUCHIP-BentMissing
+  partId: RAM
   difficulty: 1
   fixedPrefab: {fileID: 0}
 --- !u!54 &-5963445320972909298
@@ -195,42 +193,3 @@ MonoBehaviour:
   loadDelay: 0.5
   allowWhileHeld: 1
   allowWhileInspecting: 1
---- !u!114 &5202488102755004120
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5098048336788079736}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 265a9ed22d9c1f8459ee4eea7c7cd9c1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PartInfo
-  partName: Part
-  whatItDoes: 
-  whyItMatters: 
-  funFact: 
-  damages:
-  - damageName: Fried
-    cause: 
-    avoid: 
-  - damageName: Bent
-    cause: 
-    avoid: 
-  - damageName: Missing parts
-    cause: 
-    avoid: 
---- !u!114 &-5844965236017571674
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5098048336788079736}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cf11b19679262604ab3146fe7e8e9484, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PartGate
-  interactKey: 19
