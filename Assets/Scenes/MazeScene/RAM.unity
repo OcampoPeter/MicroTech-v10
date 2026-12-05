@@ -14,10 +14,10 @@ OcclusionCullingSettings:
 RenderSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 10
-  m_Fog: 0
-  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_Fog: 1
+  m_FogColor: {r: 0.23736204, g: 0.3490721, b: 0.3962264, a: 1}
   m_FogMode: 3
-  m_FogDensity: 0.01
+  m_FogDensity: 0.029
   m_LinearFogStart: 0
   m_LinearFogEnd: 300
   m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
@@ -24140,6 +24140,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1012463905220676193, guid: d82e682a0fa214d45a59982c8ca99551, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -18.070312
+      objectReference: {fileID: 0}
     - target: {fileID: 1292881773092780583, guid: d82e682a0fa214d45a59982c8ca99551, type: 3}
       propertyPath: m_Name
       value: EmptyGroup
@@ -24247,6 +24251,10 @@ PrefabInstance:
     - target: {fileID: 6574079389783135006, guid: d82e682a0fa214d45a59982c8ca99551, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6599696058334615202, guid: d82e682a0fa214d45a59982c8ca99551, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -59.350098
       objectReference: {fileID: 0}
     - target: {fileID: 7623462792013460374, guid: d82e682a0fa214d45a59982c8ca99551, type: 3}
       propertyPath: m_AnchoredPosition.x
