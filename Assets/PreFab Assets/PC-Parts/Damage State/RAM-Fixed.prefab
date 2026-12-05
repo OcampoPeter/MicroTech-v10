@@ -16,13 +16,15 @@ GameObject:
   - component: {fileID: -6033724017248522761}
   - component: {fileID: -4974763321742834875}
   - component: {fileID: 3619514309181562594}
+  - component: {fileID: 180093945561090899}
+  - component: {fileID: 6620731140845984733}
   m_Layer: 0
   m_Name: RAM-Fixed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &7035321500799866573
 Transform:
   m_ObjectHideFlags: 0
@@ -31,13 +33,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1277661270415450777}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.50000006, y: -0.49999997, z: -0.5, w: -0.5}
-  m_LocalPosition: {x: 8.357148, y: 0.7650017, z: -0.25870588}
-  m_LocalScale: {x: 83.25734, y: 56.062393, z: 90.123116}
+  m_LocalRotation: {x: 0, y: 0, z: 0.7071068, w: 0.7071068}
+  m_LocalPosition: {x: -0.441, y: 0.014954064, z: 0.065}
+  m_LocalScale: {x: 24.07792, y: 5.4235578, z: 25.986692}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 90}
 --- !u!33 &2268376067911875231
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -143,8 +145,8 @@ BoxCollider:
   m_ProvidesContacts: 1
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.026102394, y: 0.0012348206, z: 0.0045972387}
-  m_Center: {x: -3.508412e-18, y: -2.9138025e-11, z: 0.00060819864}
+  m_Size: {x: 0.027, y: 0.004, z: 0.0045972387}
+  m_Center: {x: 0, y: -0.00007076549, z: 0.00060819864}
 --- !u!114 &-6033724017248522761
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -157,7 +159,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e884a7c55785fa41ae7f869752ccabc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PartState
-  partId: RAM
+  partId: RAM-Fixed
   difficulty: 1
   fixedPrefab: {fileID: 0}
 --- !u!114 &-4974763321742834875
@@ -188,7 +190,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MapPortal
   catalog: {fileID: 11400000, guid: c5cb3ecb92866e642aa6cd6b3785762a, type: 2}
   sceneToLoad: RAM
-  interactKey: 19
+  interactKey: 30
   loadDelay: 0.5
   allowWhileHeld: 1
   allowWhileInspecting: 1
+--- !u!114 &180093945561090899
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1277661270415450777}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 265a9ed22d9c1f8459ee4eea7c7cd9c1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartInfo
+  partName: RAM
+  whatItDoes: Short-term memory that holds the data your programs are using right
+    now.
+  whyItMatters: Faulty or too little RAM causes slowdowns and crashes.
+  funFact: RAM forgets everything when the power is turned off.
+  damages: []
+--- !u!114 &6620731140845984733
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1277661270415450777}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf11b19679262604ab3146fe7e8e9484, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartGate
+  interactKey: 19

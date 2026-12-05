@@ -16,6 +16,8 @@ GameObject:
   - component: {fileID: 4150697244733937955}
   - component: {fileID: 1839719105275953352}
   - component: {fileID: 8821890787829597458}
+  - component: {fileID: -5272078880147847280}
+  - component: {fileID: -956246815293359874}
   m_Layer: 0
   m_Name: GPU-BurntMiss
   m_TagString: Untagged
@@ -33,7 +35,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.7069834, y: 0, z: 0, w: 0.7072302}
   m_LocalPosition: {x: -25.377466, y: 0.7038265, z: 6.3289647}
-  m_LocalScale: {x: 72.92635, y: 72.92635, z: 72.92635}
+  m_LocalScale: {x: 21.16955, y: 21.13008, z: 21.236357}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 6078781723260757782}
@@ -127,7 +129,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e884a7c55785fa41ae7f869752ccabc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PartState
-  partId: RAM
+  partId: GPU-BurntMiss
   difficulty: 1
   fixedPrefab: {fileID: 0}
 --- !u!54 &4150697244733937955
@@ -196,6 +198,45 @@ MonoBehaviour:
   loadDelay: 0.5
   allowWhileHeld: 1
   allowWhileInspecting: 1
+--- !u!114 &-5272078880147847280
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 502563406769156101}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 265a9ed22d9c1f8459ee4eea7c7cd9c1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartInfo
+  partName: Part
+  whatItDoes: 
+  whyItMatters: 
+  funFact: 
+  damages:
+  - damageName: Fried
+    cause: 
+    avoid: 
+  - damageName: Bent
+    cause: 
+    avoid: 
+  - damageName: Missing parts
+    cause: 
+    avoid: 
+--- !u!114 &-956246815293359874
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 502563406769156101}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf11b19679262604ab3146fe7e8e9484, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartGate
+  interactKey: 19
 --- !u!1 &8080399080682718377
 GameObject:
   m_ObjectHideFlags: 0
