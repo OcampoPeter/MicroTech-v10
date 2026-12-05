@@ -9,7 +9,7 @@ EditorBuildSettings:
     path: Assets/Scenes/TestMAP.unity
     guid: d7f7c30ec398ba74f9369f7ddceb3ea3
   - enabled: 1
-    path: Assets/Scenes/MainMenu.unity
+    path: Assets/Scenes/Main Menu.unity
     guid: b69f7b21a9d0b2e40a4140b4a282bcf6
   - enabled: 1
     path: Assets/Scenes/MazeScene/RAM.unity
