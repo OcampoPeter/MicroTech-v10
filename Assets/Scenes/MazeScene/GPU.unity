@@ -740,7 +740,7 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 8184330089017082490, guid: ff199a2ecc0b9724998d5f99cbbae9e4, type: 3}
---- !u!114 &105368398
+--- !u!114 &105368396
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -751,7 +751,9 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b5856ceda97676d4482a55abfdf642b5, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LayerRotation
+  m_EditorClassIdentifier: Assembly-CSharp::KeepRotation
+  gpuLayerName: Bent
+  gpuRotationOffset: {x: 90, y: 0, z: 0}
 --- !u!1 &105940128 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6873731625390915549, guid: 66d5bce0e8500cd49a7a42942ef37ed7, type: 3}
@@ -2072,7 +2074,7 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 8999103336271979513, guid: ff199a2ecc0b9724998d5f99cbbae9e4, type: 3}
---- !u!114 &294439458
+--- !u!114 &294439456
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2083,7 +2085,9 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b5856ceda97676d4482a55abfdf642b5, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LayerRotation
+  m_EditorClassIdentifier: Assembly-CSharp::KeepRotation
+  gpuLayerName: Bent
+  gpuRotationOffset: {x: 90, y: 0, z: 0}
 --- !u!1 &294855325 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3209010761008293297, guid: 66d5bce0e8500cd49a7a42942ef37ed7, type: 3}
@@ -6258,7 +6262,7 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -8425720268713766885, guid: ff199a2ecc0b9724998d5f99cbbae9e4, type: 3}
---- !u!114 &1064453082
+--- !u!114 &1064453080
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -6269,7 +6273,9 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b5856ceda97676d4482a55abfdf642b5, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LayerRotation
+  m_EditorClassIdentifier: Assembly-CSharp::KeepRotation
+  gpuLayerName: Bent
+  gpuRotationOffset: {x: 90, y: 0, z: 0}
 --- !u!1 &1067118918
 GameObject:
   m_ObjectHideFlags: 0
@@ -8504,6 +8510,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1232894671764050438, guid: 5f7d2f24e372ec64ba483275f6d562c7, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5375945555936417505, guid: 5f7d2f24e372ec64ba483275f6d562c7, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6914981678823873602, guid: 5f7d2f24e372ec64ba483275f6d562c7, type: 3}
       propertyPath: m_LocalPosition.x
       value: -823.5304
@@ -8542,6 +8556,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6914981678823873602, guid: 5f7d2f24e372ec64ba483275f6d562c7, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8681433369545537445, guid: 5f7d2f24e372ec64ba483275f6d562c7, type: 3}
+      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8888791100685121280, guid: 5f7d2f24e372ec64ba483275f6d562c7, type: 3}
@@ -9123,7 +9141,7 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 8829468777091971923, guid: ff199a2ecc0b9724998d5f99cbbae9e4, type: 3}
---- !u!114 &1554021320
+--- !u!114 &1554021318
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -9134,7 +9152,9 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b5856ceda97676d4482a55abfdf642b5, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LayerRotation
+  m_EditorClassIdentifier: Assembly-CSharp::KeepRotation
+  gpuLayerName: Bent
+  gpuRotationOffset: {x: 90, y: 0, z: 0}
 --- !u!1 &1562169495 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4470264349257199347, guid: 66d5bce0e8500cd49a7a42942ef37ed7, type: 3}
@@ -12718,7 +12738,7 @@ PrefabInstance:
       addedObject: {fileID: 1554021316}
     - targetCorrespondingSourceObject: {fileID: 5685018148600161798, guid: 66d5bce0e8500cd49a7a42942ef37ed7, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1554021320}
+      addedObject: {fileID: 1554021318}
     - targetCorrespondingSourceObject: {fileID: 5717995259542620974, guid: 66d5bce0e8500cd49a7a42942ef37ed7, type: 3}
       insertIndex: -1
       addedObject: {fileID: 744277961}
@@ -13090,7 +13110,7 @@ PrefabInstance:
       addedObject: {fileID: 1064453078}
     - targetCorrespondingSourceObject: {fileID: 2003389847539208296, guid: 66d5bce0e8500cd49a7a42942ef37ed7, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1064453082}
+      addedObject: {fileID: 1064453080}
     - targetCorrespondingSourceObject: {fileID: 4230781135598683117, guid: 66d5bce0e8500cd49a7a42942ef37ed7, type: 3}
       insertIndex: -1
       addedObject: {fileID: 238434192}
@@ -13195,7 +13215,7 @@ PrefabInstance:
       addedObject: {fileID: 105368394}
     - targetCorrespondingSourceObject: {fileID: 102093142530726255, guid: 66d5bce0e8500cd49a7a42942ef37ed7, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 105368398}
+      addedObject: {fileID: 105368396}
     - targetCorrespondingSourceObject: {fileID: 6493039401754980429, guid: 66d5bce0e8500cd49a7a42942ef37ed7, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1079575906}
@@ -13360,7 +13380,7 @@ PrefabInstance:
       addedObject: {fileID: 294439454}
     - targetCorrespondingSourceObject: {fileID: 6747186673856764448, guid: 66d5bce0e8500cd49a7a42942ef37ed7, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 294439458}
+      addedObject: {fileID: 294439456}
     - targetCorrespondingSourceObject: {fileID: 66605814111816048, guid: 66d5bce0e8500cd49a7a42942ef37ed7, type: 3}
       insertIndex: -1
       addedObject: {fileID: 218433925}
